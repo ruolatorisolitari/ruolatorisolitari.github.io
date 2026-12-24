@@ -9,6 +9,7 @@ project:
     - "articoli/**/*.md"
     - "articoli/index.qmd"
   resources:
+    - CNAME
     - assets/font/*
     - assets/oracolo.js
 
@@ -18,7 +19,7 @@ date-format: "D MMMM YYYY"
 website:
   title: "Ruolatori Solitari"
   description: "Giochi, strumenti, risorse e articoli per giocare di ruolo da soli, in italiano."
-  site-url: "https://ruolatorisolitari.github.io/"
+  site-url: "https://ruolatorisolitari.it/"
   repo-url: "https://github.com/ruolatorisolitari/ruolatorisolitari.github.io"
   image: assets/faser.jpg
   open-graph:
