@@ -1,0 +1,14 @@
+---
+title: "Articoli"
+description: "Resoconti, tecniche, recensioni e novità sul gioco di ruolo in solitario."
+toc: false
+listing:
+  contents: "*/index.md"
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, author, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  feed: true
+---

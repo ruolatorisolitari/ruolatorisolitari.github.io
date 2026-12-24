@@ -1,0 +1,22 @@
+# Catalogo di Ruolatori Solitari. Ogni voce diventa una riga della pagina Giochi.
+# gruppo: Giochi | Strumenti | Supplementi | Ambientazioni | Libri
+- { gruppo: Giochi, title: Heroic Havoc, sottotitolo: GDR solitario fantasy, url: "https://ruolatorisolitari.itch.io/heroic-havoc", extra: SRD online, extra_url: "https://heroichavocsrd.ruolatorisolitari.it/" }
+- { gruppo: Giochi, title: Galactic Havoc, sottotitolo: GDR solitario di avventura spaziale, url: "https://ruolatorisolitari.itch.io/galactic-havoc" }
+- { gruppo: Giochi, title: Atomic Havoc, sottotitolo: GDR solitario post-apocalittico, url: "https://ruolatorisolitari.itch.io/atomic-havoc" }
+- { gruppo: Giochi, title: Animal Havoc, sottotitolo: GDR solitario fantasy antropomorfo, url: "https://ruolatorisolitari.itch.io/animal-havoc" }
+- { gruppo: Strumenti, title: FASER, sottotitolo: Framework per Avventure Solitarie Emergenti di Ruolo, url: "https://faser.ruolatorisolitari.it/", extra: itch.io, extra_url: "https://ruolatorisolitari.itch.io/faser" }
+- { gruppo: Strumenti, title: Oracolo del Mazzo Errante, sottotitolo: Strumento di GDR solitario, url: "https://ruolatorisolitari.itch.io/oracolo-del-mazzo-errante" }
+- { gruppo: Strumenti, title: Notazione per GDR Solitario, sottotitolo: Uno standard per registrare le partite in solitario, url: "https://github.com/ruolatorisolitari/notazionegdrs/blob/main/index.md" }
+- { gruppo: Supplementi, title: Sovereign Havoc, sottotitolo: Giocare domini in Heroic Havoc, url: "https://ruolatorisolitari.itch.io/sovereign-havoc" }
+- { gruppo: Supplementi, title: Battlefield Havoc, sottotitolo: Regole skirmish per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/battlefield-havoc" }
+- { gruppo: Supplementi, title: Arcane Almanac, sottotitolo: La zine ufficiale di Heroic Havoc, url: "https://ruolatorisolitari.itch.io/arcane-almanac" }
+- { gruppo: Ambientazioni, title: Arcanastrum, sottotitolo: Un'ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/arcanastrum" }
+- { gruppo: Ambientazioni, title: Bjornfell, sottotitolo: Un'ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/bjornfell" }
+- { gruppo: Ambientazioni, title: L'Oasi di Nalshaghrik, sottotitolo: Una mini ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/loasi-di-nalshaghrik" }
+- { gruppo: Ambientazioni, title: La foresta incantata, sottotitolo: Gazetteer per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/la-foresta-incantata" }
+- { gruppo: Ambientazioni, title: Le Paludi Maledette, sottotitolo: Gazetteer per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/le-paludi-maledette" }
+- { gruppo: Libri, title: Giocare di Ruolo in Solitario, sottotitolo: "Pratiche, strumenti, esperienze", url: "https://ruolatorisolitari.itch.io/giocare-di-ruolo-in-solitario" }
+- { gruppo: Libri, title: Oltre i dadi, sottotitolo: Sbloccare i GDR solitari per i principianti, url: "https://ruolatorisolitari.itch.io/oltre-i-dadi" }
+- { gruppo: Libri, title: Giochi di Ruolo Solitari, sottotitolo: Una breve introduzione, url: "https://ruolatorisolitari.itch.io/giochi-di-ruolo-solitari-una-breve-introduzione" }
+- { gruppo: Libri, title: Oracoli e Presagi, sottotitolo: Archetipi e tecniche divinatorie per il GDR solitario, url: "https://ruolatorisolitari.itch.io/oracoli-e-presagi" }
+- { gruppo: Libri, title: Eroi dell'inconscio, sottotitolo: Archetipi junghiani nel gioco di ruolo solitario, url: "https://ruolatorisolitari.itch.io/eroi-dellinconscio" }

@@ -1,0 +1,55 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - comincia.md
+    - partecipa.md
+    - "risorse/*.md"
+    - "articoli/**/*.md"
+    - "articoli/index.qmd"
+  resources:
+    - assets/font/*
+    - assets/oracolo.js
+
+lang: it
+date-format: "D MMMM YYYY"
+
+website:
+  title: "Ruolatori Solitari"
+  description: "Giochi, strumenti, risorse e articoli per giocare di ruolo da soli, in italiano."
+  site-url: "https://ruolatorisolitari.github.io/"
+  repo-url: "https://github.com/ruolatorisolitari/ruolatorisolitari.github.io"
+  image: assets/faser.jpg
+  open-graph:
+    locale: it_IT
+  favicon: assets/ruolatori-solitari.png
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    logo: assets/ruolatori-solitari.png
+    logo-alt: ""
+    left:
+      - { text: "Per cominciare", href: comincia.md }
+      - { text: "Giochi", href: giochi.qmd }
+      - { text: "Risorse", href: risorse/index.md }
+      - { text: "Articoli", href: articoli/index.qmd }
+      - { text: "Partecipa", href: partecipa.md }
+    right:
+      - { icon: telegram, href: "https://t.me/ruolatorisolitari", aria-label: "Gruppo Telegram" }
+      - { icon: rss, href: articoli/index.xml, aria-label: "Feed RSS" }
+  page-footer:
+    left: "Ruolatori Solitari"
+    right: "[Telegram](https://t.me/ruolatorisolitari) · [itch.io](https://ruolatorisolitari.itch.io/) · [GitHub](https://github.com/ruolatorisolitari)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/custom.scss]
+      dark: [darkly, assets/custom.scss, assets/scuro.scss]
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    html-math-method: plain # niente MathJax da server esterni

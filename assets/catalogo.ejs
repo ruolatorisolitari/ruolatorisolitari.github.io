@@ -1,0 +1,23 @@
+```{=html}
+<%
+const testi = {
+  Giochi: "Regolamenti completi: ti bastano questi, qualche dado e un foglio.",
+  Strumenti: "Oracoli e metodi da unire al gioco che hai già.",
+  Supplementi: "Regole e materiale in più per Heroic Havoc.",
+  Ambientazioni: "Mondi e regioni da esplorare con Heroic Havoc.",
+  Libri: "Guide e approfondimenti sul gioco in solitario."
+};
+for (const [gruppo, intro] of Object.entries(testi)) {
+  const voci = items.filter(i => i.gruppo === gruppo);
+  if (!voci.length) continue;
+%>
+<section class="gruppo" id="<%= gruppo.toLowerCase() %>">
+<div class="gruppo-testa"><h2><%= gruppo %></h2><p><%= intro %></p></div>
+<ul>
+<% for (const v of voci) { %>
+<li><a class="titolo" href="<%= v.url %>"><%= v.title %></a><span><%= v.sottotitolo %><% if (v.extra) { %> · <a href="<%= v.extra_url %>"><%= v.extra %></a><% } %></span></li>
+<% } %>
+</ul>
+</section>
+<% } %>
+```

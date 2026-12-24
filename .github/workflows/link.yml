@@ -1,0 +1,20 @@
+# Controlla i link esterni ogni mese, o a mano dalla scheda Actions.
+# L'elenco dei link rotti è nel riepilogo dell'esecuzione.
+name: Link
+
+on:
+  schedule:
+    - cron: "17 5 1 * *"
+  workflow_dispatch:
+
+jobs:
+  link:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --scheme https --scheme http --accept 200..=299,403,429 "risorse/*.md" "*.md" "catalogo.yml"
+          fail: true

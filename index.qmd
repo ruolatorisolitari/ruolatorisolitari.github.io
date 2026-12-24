@@ -1,0 +1,62 @@
+---
+pagetitle: "Ruolatori Solitari: il gioco di ruolo in solitario, in italiano"
+description: "Giochi, strumenti, risorse e articoli per giocare di ruolo da soli, in italiano."
+page-layout: custom
+toc: false
+body-classes: casa
+listing:
+  id: ultimi
+  contents: articoli/*/index.md
+  type: default
+  sort: "date desc"
+  max-items: 3
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+```{=html}
+<section class="eroe"><div class="dentro">
+<div class="parole">
+<img src="assets/ruolatori-solitari.png" alt="" width="112" height="110">
+<h1>Ruolatori Solitari</h1>
+<p>Giocare di ruolo da soli, in italiano. Qui trovi giochi, strumenti, risorse e una comunità che gioca come te.</p>
+<p class="azioni"><a class="bottone" href="comincia.html">Comincia a giocare</a> <a href="giochi.html">Vedi i nostri giochi</a></p>
+</div>
+<form class="oracolo" id="oracolo">
+<label for="domanda">Fai una domanda all'Oracolo</label>
+<input id="domanda" type="text" autocomplete="off" maxlength="120" placeholder="La porta è chiusa a chiave?">
+<button type="submit">Tira il dado</button>
+<div class="responso" aria-live="polite"><span class="dado" aria-hidden="true">?</span><p><strong>Sì o no?</strong> <span>Quando giochi da solo, a questa domanda risponde un dado.</span></p></div>
+</form>
+</div></section>
+<script src="assets/oracolo.js" defer></script>
+```
+
+::: {.dentro .corpo}
+
+::: {.evidenza}
+[![](assets/faser.jpg){fig-alt="Un giocatore sorride alla finestra; fuori, un drago lo guarda."}](https://faser.ruolatorisolitari.it/)
+
+::: {}
+## FASER 2.0
+
+L'emulatore di game master in italiano, con licenza aperta. Risponde alle domande, muove i PNG e porta la storia dove non te l'aspetti. Lo usi con qualsiasi regolamento.
+
+Con la 2.0 arrivano anche FASERQuest, un regolamento leggero, e FASERParty, per giocare con compagni che fanno di testa loro.
+
+[Leggi e scarica FASER](https://faser.ruolatorisolitari.it/)
+:::
+:::
+
+## Dagli articoli
+
+::: {#ultimi}
+:::
+
+[Tutti gli articoli](articoli/index.qmd)
+
+## Da soli, insieme
+
+Più di 400 persone si trovano nel gruppo Telegram per scambiarsi consigli, domande e resoconti di gioco. [Entra nel gruppo](https://t.me/ruolatorisolitari) oppure [scrivi per il sito](partecipa.md).
+:::

@@ -1,0 +1,106 @@
+/*-- scss:defaults --*/
+$web-font-path: false !default; // font locali, nessuna richiesta a Google
+// Grigi dal lupo del logo, arancione dalla copertina di "Giocare di Ruolo in Solitario"
+$body-bg: #f5f6f7 !default;
+$body-color: #20262c !default;
+$link-color: #b33c00 !default;
+$font-family-sans-serif: "Alegreya", Georgia, serif !default;
+$font-family-base: "Alegreya", Georgia, serif !default;
+$headings-font-family: "Alegreya Sans", system-ui, sans-serif !default;
+$headings-font-weight: 900 !default;
+$font-size-base: 1.125rem !default;
+$navbar-bg: #20262c !default;
+$navbar-fg: #dfe3e6 !default;
+$navbar-hl: #ff8a4c !default;
+$footer-bg: #20262c !default;
+$footer-fg: #c3cad0 !default;
+
+/*-- scss:rules --*/
+@font-face { font-family: "Alegreya"; font-weight: 400; font-display: swap; src: url("/assets/font/alegreya-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya"; font-weight: 400; font-style: italic; font-display: swap; src: url("/assets/font/alegreya-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya"; font-weight: 700; font-display: swap; src: url("/assets/font/alegreya-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-weight: 500; font-display: swap; src: url("/assets/font/alegreya-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-weight: 700; font-display: swap; src: url("/assets/font/alegreya-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-weight: 900; font-display: swap; src: url("/assets/font/alegreya-sans-latin-900-normal.woff2") format("woff2"); }
+
+body { --segno: #b33c00; --riga: #d3d8dc; --piano: #e8ebed; --tenue: #55606a; }
+
+.navbar, .nav-footer, .sidebar, .listing-date, .listing-author, .listing-category, .quarto-title-meta { font-family: "Alegreya Sans", system-ui, sans-serif; }
+.navbar { min-height: 60px; background-image: none; }
+.navbar .nav-link, .navbar-title { font-weight: 700; }
+.navbar-logo { max-height: 38px; }
+@media (max-width: 991px) {
+  .navbar-container { flex-wrap: nowrap !important; > .navbar-collapse { position: absolute; top: 100%; left: 0; right: 0; background: #20262c; padding: 0 1.2rem 1rem; } }
+  .navbar-brand-container { margin: 0 auto 0 .4rem !important; max-width: none; }
+  .navbar .navbar-title { font-size: 1.1rem; }
+}
+.nav-footer { border: 0; a { color: #ff8a4c; } }
+
+main { line-height: 1.6; }
+main a { text-underline-offset: .15em; }
+:is(main, .corpo) :is(h2, h3) { border: 0; opacity: 1; line-height: 1.15; }
+:is(main, .corpo) h2 { font-size: 1.75rem; margin-top: 2.6rem; }
+#title-block-header h1.title { font-size: clamp(2.2rem, 7vw, 3.2rem); line-height: 1; }
+#title-block-header .description { font-size: 1.25rem; color: var(--tenue); }
+main table { width: 100%; }
+main table :is(td, th) { padding: .4rem .7rem; }
+main table thead th { font-family: "Alegreya Sans", system-ui, sans-serif; }
+
+.esempio { background: var(--piano); padding: 1.2rem 1.4rem .3rem; margin: 1.6rem 0; }
+
+// catalogo
+.gruppo { display: grid; grid-template-columns: 13rem 1fr; gap: 0 2.5rem; border-top: 2px solid currentColor; padding: 1.1rem 0 2.6rem;
+  h2 { margin: 0 0 .4rem; padding: 0; font-size: 1.6rem; }
+  .gruppo-testa p { color: var(--tenue); font-size: 1rem; line-height: 1.4; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { padding: .1rem 0 .8rem; margin-bottom: .75rem; border-bottom: 1px solid var(--riga); }
+  li:last-child { border: 0; margin: 0; }
+  .titolo { display: block; font-family: "Alegreya Sans", system-ui, sans-serif; font-weight: 700; font-size: 1.35rem; line-height: 1.25; text-decoration: none; }
+  .titolo:is(:hover, :focus-visible) { text-decoration: underline; }
+}
+@media (max-width: 767px) { .gruppo { grid-template-columns: 1fr; } }
+
+// elenco articoli
+.quarto-listing-default .quarto-post { border-bottom: 1px solid var(--riga); padding: 0 0 1rem; margin-bottom: 1.1rem;
+  h3.listing-title { font-size: 1.4rem; margin: 0 0 .2rem; }
+  .listing-title a, .listing-description a { text-decoration: none; color: inherit; }
+  .listing-title a:hover { color: var(--segno); }
+  .metadata, .metadata a { color: var(--tenue); text-decoration: none; }
+}
+
+// pagina iniziale
+.casa .dentro { max-width: 1060px; margin: 0 auto; padding: 0 1.3rem; }
+.casa .corpo { padding-top: 3.5rem !important; padding-bottom: 4rem; }
+.eroe { color: #e9ecee; padding: 3.4rem 0 3.8rem !important;
+  background: linear-gradient(118deg, #2b333b 0 34%, transparent 34%), linear-gradient(62deg, #20262c 0 58%, #262e35 58% 76%, #313a43 76%);
+  .dentro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3.5rem; align-items: center; }
+  img { display: block; margin-bottom: 1.2rem; clip-path: circle(48% at 49% 49%); }
+  h1 { font-size: clamp(2.8rem, 8vw, 4.4rem); line-height: .92; margin: 0 0 1.1rem; color: #fff; }
+  p { font-size: 1.25rem; line-height: 1.45; }
+  .azioni { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; margin: 1.5rem 0 0; font-family: "Alegreya Sans", system-ui, sans-serif; font-weight: 700; a { color: #ff8a4c; } }
+  .azioni .bottone, .oracolo button { background: #ff6a1f; color: #20262c; text-decoration: none; padding: .55rem 1.2rem; border: 0; border-radius: 3px; font-weight: 700; }
+  .azioni .bottone:hover, .oracolo button:hover { background: #ff8a4c; }
+}
+.oracolo { background: #f5f6f7; color: #20262c; padding: 1.5rem; border-radius: 4px; font-family: "Alegreya Sans", system-ui, sans-serif;
+  label { display: block; font-weight: 900; font-size: 1.35rem; margin-bottom: .7rem; }
+  input { width: 100%; padding: .6rem .8rem; border: 1px solid #7c8790; border-radius: 3px; background: #fff; color: #20262c; margin-bottom: .7rem; }
+  input::placeholder { color: #66717b; }
+  button { width: 100%; font-size: 1.15rem; }
+  .responso { display: flex; gap: 1rem; align-items: center; margin-top: 1.3rem; min-height: 6.4rem; }
+  .responso p { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+  strong { display: block; font-weight: 900; font-size: 1.7rem; line-height: 1.1; margin-bottom: .2rem; }
+  .dado { flex: none; width: 4rem; height: 4rem; display: grid; place-items: center; background: #20262c; color: #fff; border-radius: 9px; font-weight: 900; font-size: 2.2rem; line-height: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dado.tira { animation: tira .35s ease-out; }
+  @keyframes tira { from { transform: rotate(-200deg) scale(.7); } }
+}
+.evidenza { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center;
+  p { margin-bottom: .9rem; }
+  img { width: 100%; display: block; border-radius: 4px; }
+  h2 { margin-top: 0 !important; font-size: 2.2rem !important; }
+}
+@media (max-width: 767px) {
+  .eroe { padding: 2rem 0 2.4rem !important; .dentro { grid-template-columns: 1fr; gap: 2.2rem; } img { width: 84px; height: auto; } }
+  .evidenza { grid-template-columns: 1fr; gap: 1.2rem; }
+}

@@ -1,0 +1,9 @@
+---
+title: "Giochi"
+description: "Tutto quello che abbiamo pubblicato: giochi, strumenti, supplementi, ambientazioni e libri."
+toc: false
+listing:
+  contents: catalogo.yml
+  template: assets/catalogo.ejs
+  sort: false
+---
