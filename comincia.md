@@ -56,7 +56,7 @@ Nessuno aveva deciso prima che i fogli bruciassero. Il gioco in solitario è que
 
 **"Se decido tutto io, dov'è la sorpresa?"** Non decidi tutto tu. L'oracolo e i dadi ti danno risposte che non avresti scelto, e tu devi farle quadrare.
 
-**"Devo scrivere tutto?"** No. C'è chi tiene un diario e chi segna tre parole per scena. Se vuoi un metodo, prova la [Notazione per GDR Solitario](https://github.com/ruolatorisolitari/notazionegdrs/blob/main/index.md).
+**"Devo scrivere tutto?"** No. C'è chi tiene un diario e chi segna tre parole per scena. Se vuoi un metodo, prova [Lonelog](https://lonelog.itch.io/lonelog), una notazione breve disponibile anche in italiano.
 
 **"E se una risposta non ha senso?"** Tira di nuovo, oppure cambiala. Il tavolo è tuo.
 
