@@ -4,6 +4,6 @@ toc: false
 search: false
 ---
 
-Forse hai seguito un link al vecchio portale, che non è più in linea.
+Forse hai seguito un link al vecchio sito, che non è più in linea.
 
 Puoi andare alla [pagina iniziale](/index.qmd), cercare tra gli [articoli](/articoli/index.qmd) o guardare le [risorse](/risorse/index.md).

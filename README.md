@@ -10,6 +10,7 @@ arriva in `main`, GitHub compila il sito e lo pubblica dal ramo `gh-pages`.
 | Risorse | `risorse/index.md` (italiano), `risorse/inglese.md` |
 | Guida e contatti | `comincia.md`, `partecipa.md` |
 | Articoli | `articoli/` |
+| Elenco degli episodi del podcast | `podcast.md` |
 | Colori e font | `assets/custom.scss`, `assets/scuro.scss` |
 
 ## Aggiungere un articolo
