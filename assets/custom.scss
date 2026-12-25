@@ -95,6 +95,7 @@ main table thead th { font-family: "Alegreya Sans", system-ui, sans-serif; }
   .dado.tira { animation: tira .35s ease-out; }
   @keyframes tira { from { transform: rotate(-200deg) scale(.7); } }
 }
+.evidenza + .evidenza { margin-top: 3.5rem; }
 .evidenza { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center;
   p { margin-bottom: .9rem; }
   img { width: 100%; display: block; border-radius: 4px; }

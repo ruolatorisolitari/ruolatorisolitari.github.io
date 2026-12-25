@@ -1,6 +1,6 @@
 # Catalogo di Ruolatori Solitari. Ogni voce diventa una riga della pagina Giochi.
 # gruppo: Giochi | Strumenti | Supplementi | Ambientazioni | Libri
-- { gruppo: Giochi, title: Heroic Havoc, sottotitolo: GDR solitario fantasy, url: "https://ruolatorisolitari.itch.io/heroic-havoc", extra: SRD online, extra_url: "https://heroichavocsrd.ruolatorisolitari.it/" }
+- { gruppo: Giochi, title: Heroic Havoc, sottotitolo: GDR solitario fantasy, url: "https://heroichavoc.ruolatorisolitari.it/", extra: SRD online, extra_url: "https://heroichavoc.ruolatorisolitari.it/srd/" }
 - { gruppo: Giochi, title: Galactic Havoc, sottotitolo: GDR solitario di avventura spaziale, url: "https://ruolatorisolitari.itch.io/galactic-havoc" }
 - { gruppo: Giochi, title: Atomic Havoc, sottotitolo: GDR solitario post-apocalittico, url: "https://ruolatorisolitari.itch.io/atomic-havoc" }
 - { gruppo: Giochi, title: Animal Havoc, sottotitolo: GDR solitario fantasy antropomorfo, url: "https://ruolatorisolitari.itch.io/animal-havoc" }

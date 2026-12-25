@@ -9,7 +9,7 @@ Non è come scrivere un racconto, perché non sai come va a finire. E non è un 
 
 ## Che cosa ti serve
 
-- **Un regolamento.** Va bene quello che conosci già, oppure un gioco nato per il solitario, come [Heroic Havoc](https://ruolatorisolitari.itch.io/heroic-havoc).
+- **Un regolamento.** Va bene quello che conosci già, oppure un gioco nato per il solitario, come [Heroic Havoc](https://heroichavoc.ruolatorisolitari.it/).
 - **Un oracolo.** Risponde alle domande che faresti al master. Molti giochi solitari ne hanno uno. Per gli altri c'è [FASER](https://faser.ruolatorisolitari.it/).
 - **Dadi, carta e penna.** Bastano pochi appunti per ricordare dove eri rimasto.
 

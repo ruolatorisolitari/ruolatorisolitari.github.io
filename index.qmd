@@ -49,6 +49,20 @@ Con la 2.0 arrivano anche FASERQuest, un regolamento leggero, e FASERParty, per 
 :::
 :::
 
+::: {.evidenza}
+[![](assets/heroic-havoc.png){fig-alt="Logo di Heroic Havoc, GDR solitario fantasy, con un minotauro."}](https://heroichavoc.ruolatorisolitari.it/)
+
+::: {}
+## Heroic Havoc
+
+Il nostro gioco di ruolo fantasy in solitario, con il ritmo dei librogame degli anni '80 e senza una trama già scritta. Crei l'eroe in pochi minuti e parti.
+
+Sul sito trovi le regole complete da leggere online, i supplementi e le ambientazioni.
+
+[Scopri Heroic Havoc](https://heroichavoc.ruolatorisolitari.it/)
+:::
+:::
+
 ## Dagli articoli
 
 ::: {#ultimi}
