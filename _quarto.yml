@@ -5,6 +5,7 @@ project:
     - "*.qmd"
     - comincia.md
     - partecipa.md
+    - podcast.md
     - "risorse/*.md"
     - "articoli/**/*.md"
     - "articoli/index.qmd"
@@ -37,6 +38,7 @@ website:
       - { text: "Giochi", href: giochi.qmd }
       - { text: "Risorse", href: risorse/index.md }
       - { text: "Articoli", href: articoli/index.qmd }
+      - { text: "Podcast", href: podcast.md }
       - { text: "Partecipa", href: partecipa.md }
     right:
       - { icon: telegram, href: "https://t.me/ruolatorisolitari", aria-label: "Gruppo Telegram" }
