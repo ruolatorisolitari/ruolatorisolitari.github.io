@@ -1,7 +1,7 @@
 ---
 title: "Il paradosso vincente: quando il metagame diventa necessario nel GDR solitario"
 description: "Chi gioca da solo sa sempre più del proprio personaggio. Ecco come usarlo a vantaggio della storia."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2024-11-17
 categories: [Riflessioni]
 aliases: [/2024/11/17/il-paradosso-vincente-quando-il-metagame-diventa-necessario-nel-gdr-solitario/]

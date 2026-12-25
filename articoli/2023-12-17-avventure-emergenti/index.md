@@ -1,7 +1,7 @@
 ---
 title: "Progettare avventure emergenti: una proposta di template"
 description: "Uno schema da compilare per preparare avventure senza una trama prestabilita."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2023-12-17
 categories: [Tecniche]
 ---

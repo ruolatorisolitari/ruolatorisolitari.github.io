@@ -1,7 +1,7 @@
 ---
 title: "La diegesi nel gioco di ruolo"
 description: "Che cosa fa parte del mondo di gioco e che cosa no, e perché conviene partire dalla situazione e non dalla scheda."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2024-03-13
 categories: [Riflessioni]
 ---
