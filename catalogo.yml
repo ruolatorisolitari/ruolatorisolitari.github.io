@@ -1,21 +1,25 @@
 # Catalogo di Ruolatori Solitari. Ogni voce diventa una riga della pagina Giochi.
 # gruppo: Giochi | Strumenti | Supplementi | Ambientazioni | Libri
-- { gruppo: Giochi, title: Heroic Havoc, sottotitolo: GDR solitario fantasy, url: "https://heroichavoc.ruolatorisolitari.it/", extra: SRD online, extra_url: "https://heroichavoc.ruolatorisolitari.it/srd/" }
-- { gruppo: Giochi, title: Galactic Havoc, sottotitolo: GDR solitario di avventura spaziale, url: "https://ruolatorisolitari.itch.io/galactic-havoc" }
-- { gruppo: Giochi, title: Atomic Havoc, sottotitolo: GDR solitario post-apocalittico, url: "https://ruolatorisolitari.itch.io/atomic-havoc" }
-- { gruppo: Giochi, title: Animal Havoc, sottotitolo: GDR solitario fantasy antropomorfo, url: "https://ruolatorisolitari.itch.io/animal-havoc" }
-- { gruppo: Strumenti, title: FASER, sottotitolo: Framework per Avventure Solitarie Emergenti di Ruolo, url: "https://faser.ruolatorisolitari.it/", extra: itch.io, extra_url: "https://ruolatorisolitari.itch.io/faser" }
-- { gruppo: Strumenti, title: Oracolo del Mazzo Errante, sottotitolo: Strumento di GDR solitario, url: "https://ruolatorisolitari.itch.io/oracolo-del-mazzo-errante" }
-- { gruppo: Supplementi, title: Sovereign Havoc, sottotitolo: Giocare domini in Heroic Havoc, url: "https://ruolatorisolitari.itch.io/sovereign-havoc" }
-- { gruppo: Supplementi, title: Battlefield Havoc, sottotitolo: Regole skirmish per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/battlefield-havoc" }
-- { gruppo: Supplementi, title: Arcane Almanac, sottotitolo: La zine ufficiale di Heroic Havoc, url: "https://ruolatorisolitari.itch.io/arcane-almanac" }
-- { gruppo: Ambientazioni, title: Arcanastrum, sottotitolo: Un'ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/arcanastrum" }
-- { gruppo: Ambientazioni, title: Bjornfell, sottotitolo: Un'ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/bjornfell" }
-- { gruppo: Ambientazioni, title: L'Oasi di Nalshaghrik, sottotitolo: Una mini ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/loasi-di-nalshaghrik" }
-- { gruppo: Ambientazioni, title: La foresta incantata, sottotitolo: Gazetteer per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/la-foresta-incantata" }
-- { gruppo: Ambientazioni, title: Le Paludi Maledette, sottotitolo: Gazetteer per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/le-paludi-maledette" }
-- { gruppo: Libri, title: Giocare di Ruolo in Solitario, sottotitolo: "Pratiche, strumenti, esperienze", url: "https://ruolatorisolitari.itch.io/giocare-di-ruolo-in-solitario" }
-- { gruppo: Libri, title: Oltre i dadi, sottotitolo: Sbloccare i GDR solitari per i principianti, url: "https://ruolatorisolitari.itch.io/oltre-i-dadi" }
-- { gruppo: Libri, title: Giochi di Ruolo Solitari, sottotitolo: Una breve introduzione, url: "https://ruolatorisolitari.itch.io/giochi-di-ruolo-solitari-una-breve-introduzione" }
-- { gruppo: Libri, title: Oracoli e Presagi, sottotitolo: Archetipi e tecniche divinatorie per il GDR solitario, url: "https://ruolatorisolitari.itch.io/oracoli-e-presagi" }
-- { gruppo: Libri, title: Eroi dell'inconscio, sottotitolo: Archetipi junghiani nel gioco di ruolo solitario, url: "https://ruolatorisolitari.itch.io/eroi-dellinconscio" }
+# È il catalogo generale dei titoli pubblicati. Lo stato di lavorazione e i titoli
+# non ancora usciti stanno nel catalogo.yml di ogni collana.
+# collana, repo, sorgente: dove si trova il testo (repo sta in github.com/ruolatorisolitari).
+# Senza sorgente: il testo non è ancora nel repository. Questi campi non compaiono sul sito.
+- { gruppo: Giochi, title: Heroic Havoc, sottotitolo: GDR solitario fantasy, url: "https://heroichavoc.ruolatorisolitari.it/", extra: SRD online, extra_url: "https://heroichavoc.ruolatorisolitari.it/srd/", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/regolamento/heroic-havoc.md }
+- { gruppo: Giochi, title: Galactic Havoc, sottotitolo: GDR solitario di avventura spaziale, url: "https://ruolatorisolitari.itch.io/galactic-havoc", collana: Heroic Havoc, repo: heroichavoc }
+- { gruppo: Giochi, title: Atomic Havoc, sottotitolo: GDR solitario post-apocalittico, url: "https://ruolatorisolitari.itch.io/atomic-havoc", collana: Heroic Havoc, repo: heroichavoc }
+- { gruppo: Giochi, title: Animal Havoc, sottotitolo: GDR solitario fantasy antropomorfo, url: "https://ruolatorisolitari.itch.io/animal-havoc", collana: Heroic Havoc, repo: heroichavoc }
+- { gruppo: Strumenti, title: FASER, sottotitolo: Framework per Avventure Solitarie Emergenti di Ruolo, url: "https://faser.ruolatorisolitari.it/", extra: itch.io, extra_url: "https://ruolatorisolitari.itch.io/faser", collana: FASER, repo: faser, sorgente: testi/faser.md }
+- { gruppo: Strumenti, title: Oracolo del Mazzo Errante, sottotitolo: Strumento di GDR solitario, url: "https://ruolatorisolitari.itch.io/oracolo-del-mazzo-errante", collana: Libri e strumenti, repo: libri, sorgente: testi/oracolo-del-mazzo-errante.md }
+- { gruppo: Supplementi, title: Sovereign Havoc, sottotitolo: Giocare domini in Heroic Havoc, url: "https://ruolatorisolitari.itch.io/sovereign-havoc", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/supplementi/sovereign-havoc.md }
+- { gruppo: Supplementi, title: Battlefield Havoc, sottotitolo: Regole skirmish per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/battlefield-havoc", collana: Heroic Havoc, repo: heroichavoc }
+- { gruppo: Supplementi, title: Arcane Almanac, sottotitolo: La zine ufficiale di Heroic Havoc, url: "https://ruolatorisolitari.itch.io/arcane-almanac", collana: Heroic Havoc, repo: heroichavoc }
+- { gruppo: Ambientazioni, title: Arcanastrum, sottotitolo: Un'ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/arcanastrum", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/ambientazioni/arcanastrum.md }
+- { gruppo: Ambientazioni, title: Bjornfell, sottotitolo: Un'ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/bjornfell", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/ambientazioni/bjornfell.md }
+- { gruppo: Ambientazioni, title: L'Oasi di Nalshaghrik, sottotitolo: Una mini ambientazione per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/loasi-di-nalshaghrik", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/gazetteer/oasi-di-nalshaghrik.md }
+- { gruppo: Ambientazioni, title: La foresta incantata, sottotitolo: Gazetteer per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/la-foresta-incantata", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/gazetteer/foresta-incantata.md }
+- { gruppo: Ambientazioni, title: Le Paludi Maledette, sottotitolo: Gazetteer per Heroic Havoc, url: "https://ruolatorisolitari.itch.io/le-paludi-maledette", collana: Heroic Havoc, repo: heroichavoc, sorgente: testi/gazetteer/paludi-maledette.md }
+- { gruppo: Libri, title: Giocare di Ruolo in Solitario, sottotitolo: "Pratiche, strumenti, esperienze", url: "https://ruolatorisolitari.itch.io/giocare-di-ruolo-in-solitario", collana: Libri e strumenti, repo: libri, sorgente: testi/giocare-di-ruolo-in-solitario.md }
+- { gruppo: Libri, title: Oltre i dadi, sottotitolo: Sbloccare i GDR solitari per i principianti, url: "https://ruolatorisolitari.itch.io/oltre-i-dadi", collana: Libri e strumenti, repo: libri, sorgente: testi/oltre-i-dadi.md }
+- { gruppo: Libri, title: Giochi di Ruolo Solitari, sottotitolo: Una breve introduzione, url: "https://ruolatorisolitari.itch.io/giochi-di-ruolo-solitari-una-breve-introduzione", collana: Libri e strumenti, repo: libri, sorgente: testi/breve-introduzione.md }
+- { gruppo: Libri, title: Oracoli e Presagi, sottotitolo: Archetipi e tecniche divinatorie per il GDR solitario, url: "https://ruolatorisolitari.itch.io/oracoli-e-presagi", collana: Libri e strumenti, repo: libri, sorgente: testi/oracoli-e-presagi.md }
+- { gruppo: Libri, title: Eroi dell'inconscio, sottotitolo: Archetipi junghiani nel gioco di ruolo solitario, url: "https://ruolatorisolitari.itch.io/eroi-dellinconscio", collana: Libri e strumenti, repo: libri, sorgente: testi/eroi-dellinconscio.md }
