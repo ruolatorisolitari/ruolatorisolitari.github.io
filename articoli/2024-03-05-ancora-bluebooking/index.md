@@ -1,7 +1,7 @@
 ---
 title: "Ancora bluebooking"
 description: "Strumenti, abitudini, difficoltà ed esempi per chi vuole usare il bluebooking nel gioco solitario."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2024-03-05
 categories: [Tecniche]
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bluebooking e GDRS"
 description: "Che cos'è il bluebooking e come usarlo per tenere traccia di personaggi, PNG, trame e luoghi quando giochi da solo."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2023-11-01
 categories: [Tecniche]
 aliases: [/2023/11/01/bluebooking-e-gdrs-approfondisci-la-tua-esperienza-di-gioco/]

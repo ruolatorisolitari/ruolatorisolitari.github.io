@@ -1,7 +1,7 @@
 ---
 title: "Perché non è necessario scrivere un diario nel gioco di ruolo in solitario"
 description: "Registrazioni, appunti minimi, teatro della mente, voce, disegni e strumenti digitali al posto del diario."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2025-02-24
 categories: [Tecniche]
 aliases: [/2025/02/24/perche-non-e-necessario-scrivere-un-diario-nel-gioco-di-ruolo-in-solitario/]

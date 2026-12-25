@@ -1,7 +1,7 @@
 ---
 title: "Come un personaggio agisce: le funzioni diverse dell'oracolo e delle abilità"
 description: "L'oracolo decide come reagisce il mondo. Che cosa fa il personaggio lo decidi tu."
-author: "Ruolatori Solitari"
+author: "Roberto Bisceglie"
 date: 2023-11-16
 categories: [Tecniche]
 aliases: [/2023/11/16/come-un-personaggio-agisce-le-funzioni-diverse-delloracolo-e-delle-abilita/]
