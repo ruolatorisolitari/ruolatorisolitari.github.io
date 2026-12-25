@@ -1,0 +1,1232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Ruolatori Solitari</title>
+<link>https://ruolatorisolitari.it/articoli/</link>
+<atom:link href="https://ruolatorisolitari.it/articoli/index.xml" rel="self" type="application/rss+xml"/>
+<description>Resoconti, tecniche, recensioni e novità sul gioco di ruolo in solitario.</description>
+<image>
+<url>https://ruolatorisolitari.it/assets/faser.jpg</url>
+<title>Ruolatori Solitari</title>
+<link>https://ruolatorisolitari.it/articoli/</link>
+</image>
+<generator>quarto-1.6.42</generator>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Si riparte</title>
+  <dc:creator>Ruolatori Solitari</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2026-12-24-si-riparte/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Il vecchio sito di Ruolatori Solitari non è più in linea. Questo è il sito nuovo.</p>
+<section id="che-cosa-trovi-già" class="level2">
+<h2 class="anchored" data-anchor-id="che-cosa-trovi-già">Che cosa trovi già</h2>
+<ul>
+<li><a href="../../comincia.html">Per cominciare</a>: che cosa ti serve e come si gioca la prima scena.</li>
+<li><a href="../../giochi.html">Giochi</a>: tutto quello che abbiamo pubblicato, in una pagina sola.</li>
+<li><a href="../../risorse/index.html">Risorse</a>: giochi, motori, oracoli e strumenti, in italiano e in inglese.</li>
+</ul>
+<p>C’è anche <a href="https://faser.ruolatorisolitari.it/">FASER 2.0</a>, da leggere online o da scaricare.</p>
+</section>
+<section id="che-cosa-manca" class="level2">
+<h2 class="anchored" data-anchor-id="che-cosa-manca">Che cosa manca</h2>
+<p>Abbiamo recuperato e rivisto una parte dei <a href="../../articoli/index.html">vecchi articoli</a>, ma non tutti. Se hai salvato una copia di qualche pagina, scrivilo nel <a href="https://t.me/ruolatorisolitari">gruppo Telegram</a>.</p>
+</section>
+<section id="come-dare-una-mano" class="level2">
+<h2 class="anchored" data-anchor-id="come-dare-una-mano">Come dare una mano</h2>
+<p>Il sito è aperto. Puoi <a href="../../partecipa.html">proporre un articolo</a>, segnalare una risorsa o correggere un errore.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Novità</category>
+  <guid>https://ruolatorisolitari.it/articoli/2026-12-24-si-riparte/</guid>
+  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Non è tutto journaling quel che è solo</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2025-03-26-non-e-tutto-journaling/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Negli ultimi anni il gioco di ruolo solitario ha conquistato una fetta sempre più visibile del mercato. Con tanti titoli e stili diversi, “GDR solitario” è diventato un’etichetta ombrello, usata per esperienze che hanno poco in comune.</p>
+<p>C’è chi immagina un’avventura piena di combattimenti, mappe, dadi e tabelle. C’è chi si aspetta un’esperienza diaristica, lenta e intima, fatta di lettere, ricordi e monologhi interiori. Entrambi stanno giocando a un “gioco solitario”.</p>
+<p>Questo articolo propone un modello per fare chiarezza, senza definizioni rigide: un continuum tra due poli teorici, il <strong>gioco di ruolo solitario “puro”</strong> e il <strong>journaling game “puro”</strong>. I giochi si distribuiscono lungo questa linea, e molti sono ibridi. Riconoscere i due poli aiuta a progettare, a scegliere e a parlare di ciò che stiamo giocando.</p>
+<section id="il-gdr-solitario-puro" class="level2">
+<h2 class="anchored" data-anchor-id="il-gdr-solitario-puro">Il GDR solitario “puro”</h2>
+<p>Il GDR solitario “puro” conserva ciò che definisce il gioco di ruolo tradizionale: scelta, conseguenza e possibilità. Tutto accade nella mente, o nel quaderno, di una sola persona. Non c’è un GM esterno, ma ci sono comunque problemi da risolvere, situazioni da affrontare e mondi da esplorare.</p>
+<p>La sua caratteristica principale è l’<strong>infinità tattica</strong>: per risolvere un problema il personaggio può tentare qualsiasi azione, e qualcosa ne stabilisce l’esito (l’<em>adjudication</em>). In un GDR classico è compito del GM. Qui ci pensano gli strumenti del gioco: oracoli, sistemi di risoluzione, tabelle, interpretazioni libere.</p>
+<p>La seconda caratteristica è la <strong>storia emergente</strong>. La trama non è scritta: si scopre reagendo, tirando i dadi, interrogando gli oracoli e interpretando le conseguenze. Si forma passo dopo passo, come una pista nella neve.</p>
+<p>La terza è l’<strong>immaginazione attiva</strong>, in senso junghiano. Si gioca per scoprire qualcosa, in dialogo con le proprie immagini interne, e il personaggio diventa anche un’espressione dell’inconscio.</p>
+<p>È una struttura aperta e sistemica, che si affronta con lo spirito con cui si esplora un dungeon. Contano la <em>libertà di agire</em> e la <em>scoperta del mondo attraverso il gioco</em>. La scrittura è uno degli strumenti possibili.</p>
+</section>
+<section id="il-journaling-game-puro" class="level2">
+<h2 class="anchored" data-anchor-id="il-journaling-game-puro">Il journaling game “puro”</h2>
+<p>Nel journaling game “puro” il giocatore è soprattutto un autore, e il gioco consiste nello scrivere.</p>
+<p>La struttura si basa di solito su <strong>prompt</strong>: domande, frasi, immagini, carte o frammenti che guidano la scrittura. Il giocatore dà voce al personaggio e racconta ciò che il prompt gli suggerisce.</p>
+<p>Il gioco è <em>character-driven</em>. La trama esterna, se esiste, è spesso un pretesto per raccontare il vissuto interno: desideri, paure, ricordi, traumi. Non si cerca la vittoria.</p>
+<p>Sul piano meccanico, i journaling game <strong>rinunciano all’infinità tattica</strong>. Le azioni sono suggerite o contenute nei prompt, e le scelte sono più espressive che strategiche. L’incertezza riguarda il significato: <em>che cosa rivela questa scena del mio personaggio? Che cosa sto dicendo di me, scrivendola così?</em></p>
+<p>A volte è una scrittura quasi terapeutica, a volte radicalmente narrativa, ma sempre rivolta verso l’interno.</p>
+</section>
+<section id="il-continuum" class="level2">
+<h2 class="anchored" data-anchor-id="il-continuum">Il continuum</h2>
+<p>I “poli puri” servono a mettere a fuoco le differenze, ma nessun gioco reale è del tutto puro. La maggior parte dei titoli sta <strong>in mezzo</strong>: journaling game con elementi casuali e spunti d’azione, giochi tattici con momenti di scrittura introspettiva.</p>
+<p>Per orientarsi si può immaginare una <strong>mappa</strong> con due assi:</p>
+<ul>
+<li>sull’asse <strong>orizzontale</strong>, la struttura narrativa: a sinistra <em>libertà tattica e storia emergente</em>, a destra <em>prompt guidati e struttura fissa</em>;</li>
+<li>sull’asse <strong>verticale</strong>, l’orientamento operativo del giocatore: in basso l’<em>interazione sistemica</em> (regole, tabelle, esiti incerti, gestione di risorse), in alto l’<em>espressione narrativa</em> (significato, stile, tono, riflessione personale).</li>
+</ul>
+<p>Il modello descrive <strong>quale esperienza il gioco struttura e valorizza</strong>, e nessuna posizione è migliore di un’altra. Alcuni esempi:</p>
+<ul>
+<li><em>Ironsworn</em> è in basso a destra: molto sistema, molta libertà tattica, ma anche struttura e script.</li>
+<li><em>Thousand Year Old Vampire</em> è in alto, al centro-destra: narrativa strutturata e prompt forti, con ampio spazio all’interpretazione.</li>
+<li><em>Alone Among the Stars</em> è al centro: oracoli semplici e liberi, con forti elementi di tono e suggestione.</li>
+<li><em>Field Guide to Memory</em> è in alto a destra: struttura guidata, espressività alta, poco spazio all’imprevisto.</li>
+<li><em>Four Against Darkness</em>, come controesempio, è in basso a sinistra: sistema e dungeon crawling, con introspezione quasi nulla.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://ruolatorisolitari.it/articoli/2025-03-26-non-e-tutto-journaling/grafico_gdrs.png" class="img-fluid figure-img"></p>
+<figcaption>Mappa concettuale dei giochi solitari: struttura narrativa in orizzontale, orientamento operativo in verticale</figcaption>
+</figure>
+</div>
+</section>
+<section id="perché-importa" class="level2">
+<h2 class="anchored" data-anchor-id="perché-importa">Perché importa?</h2>
+<p>Per chi scrive giochi, la distinzione aiuta a <strong>capire che cosa si sta costruendo</strong>. Un sistema con oracoli, risoluzioni e mappe ha bisogno di coerenza meccanica e apertura tattica. Un gioco basato su prompt e introspezione richiede cura nel tono, nei tempi e nella voce. Chi confonde i due rischia un gioco che non funziona in nessuno dei due modi.</p>
+<p>Per chi gioca, serve a <strong>sapere che cosa aspettarsi</strong>. Vuoi esplorare un mondo o una ferita? Vuoi scoprire che cosa succede o come ti senti? Chiamare entrambi “GDRS” è comodo, ma fuorviante.</p>
+<p>Poi c’è la comunicazione: cataloghi, recensioni, vetrine digitali. Servono più parole. Questo è un journaling game. Questo è un dungeon crawler solitario. Questo è un solitario narrativo tattico, con prompt vagamente introspettivi.</p>
+</section>
+<section id="e-quindi" class="level2">
+<h2 class="anchored" data-anchor-id="e-quindi">E quindi?</h2>
+<p>La parola “solitario” dice solo che giochi da solo. Se un gioco ti lascia libero di agire, esplorare e risolvere, è un GDR solitario. Se ti chiede di raccontare, scrivere e riflettere, è un journaling game. Se fa entrambe le cose sei in buona compagnia, perché la maggior parte dei giochi interessanti sta lì in mezzo.</p>
+<p>Più dell’etichetta, conviene guardare <strong>che cosa chiede il gioco, che cosa promette e come ti ci fa arrivare</strong>.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Riflessioni</category>
+  <guid>https://ruolatorisolitari.it/articoli/2025-03-26-non-e-tutto-journaling/</guid>
+  <pubDate>Wed, 26 Mar 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Perché non è necessario scrivere un diario nel gioco di ruolo in solitario</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2025-02-24-senza-diario/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Molti pensano che per giocare di ruolo da soli si debba tenere un diario dettagliato dell’avventura. Scrivere può essere un ottimo modo per giocare, ma ce ne sono altri. Ecco sei alternative.</p>
+<section id="registrazione-audio-o-video" class="level2">
+<h2 class="anchored" data-anchor-id="registrazione-audio-o-video">Registrazione audio o video</h2>
+<p>Se preferisci parlare, registra le sessioni con lo smartphone, come se raccontassi l’avventura in un podcast.</p>
+<ul>
+<li><strong>È immediato.</strong> Non devi fermarti a scrivere.</li>
+<li><strong>È espressivo.</strong> Il tono, le emozioni e le pause restano nella registrazione.</li>
+<li><strong>È un archivio.</strong> Puoi riascoltare la partita anche dopo anni.</li>
+</ul>
+<p>Puoi tenere le registrazioni per te o condividerle con una comunità.</p>
+</section>
+<section id="appunti-minimi" class="level2">
+<h2 class="anchored" data-anchor-id="appunti-minimi">Appunti minimi</h2>
+<p>Annota solo ciò che ti servirà in seguito: nomi, eventi, dettagli. Per esempio:</p>
+<ul>
+<li><strong>Luogo:</strong> villaggio di Morin</li>
+<li><strong>Evento chiave:</strong> il locandiere ha offerto una mappa con una strada alternativa</li>
+<li><strong>Nemico incontrato:</strong> banditi sulla via del bosco</li>
+<li><strong>Oggetto trovato:</strong> un anello con un’incisione misteriosa</li>
+</ul>
+<p>Quattro righe bastano a mantenere la coerenza della storia. Va bene una pagina di taccuino, un documento digitale o una serie di note vocali.</p>
+</section>
+<section id="il-teatro-della-mente" class="level2">
+<h2 class="anchored" data-anchor-id="il-teatro-della-mente">Il teatro della mente</h2>
+<p>Alcuni giocano <strong>solo nella propria immaginazione</strong>, senza annotare nulla. Il personaggio attraversa un tempio in rovina e tu vedi le stanze una dopo l’altra, come in un sogno a occhi aperti.</p>
+<p>Servono una buona memoria e un po’ di concentrazione. In cambio non devi mai interromperti.</p>
+</section>
+<section id="giocare-a-voce-alta" class="level2">
+<h2 class="anchored" data-anchor-id="giocare-a-voce-alta">Giocare a voce alta</h2>
+<p>Se ti capita di parlare da solo mentre giochi, fanne un metodo. Recita i dialoghi, descrivi i luoghi come farebbe un master con il suo gruppo. Quando il personaggio incontra un mercante losco, prova a dargli una voce.</p>
+<p>È anche un buon esercizio di narrazione orale e di improvvisazione.</p>
+</section>
+<section id="disegni-e-mappe" class="level2">
+<h2 class="anchored" data-anchor-id="disegni-e-mappe">Disegni e mappe</h2>
+<p>Puoi disegnare i luoghi visitati, gli oggetti trovati, i personaggi incontrati. Lo schizzo di un dungeon con due annotazioni è spesso più utile di un lungo paragrafo. Lo stesso vale per gli stemmi delle fazioni o per i simboli di un enigma. Con il tempo ti ritrovi un diario illustrato.</p>
+</section>
+<section id="strumenti-digitali" class="level2">
+<h2 class="anchored" data-anchor-id="strumenti-digitali">Strumenti digitali</h2>
+<ul>
+<li><strong>App di note,</strong> come Notion, Evernote o OneNote, per i dettagli essenziali.</li>
+<li><strong>Chatbot e IA generative,</strong> che possono tenere traccia della storia al posto tuo.</li>
+<li><strong>Generatori casuali di eventi:</strong> l’elenco dei risultati è già un promemoria di ciò che è successo.</li>
+</ul>
+</section>
+<section id="quale-scegliere" class="level2">
+<h2 class="anchored" data-anchor-id="quale-scegliere">Quale scegliere?</h2>
+<p>Se scrivere un diario ti piace, continua. Se ti annoia o ti stanca, prova uno di questi metodi, o combinane più di uno: qualche appunto mentre giochi a voce alta, oppure una registrazione e uno schizzo per i momenti importanti.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Tecniche</category>
+  <guid>https://ruolatorisolitari.it/articoli/2025-02-24-senza-diario/</guid>
+  <pubDate>Mon, 24 Feb 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>GDR solitari: una guida per chi si sente sopraffatto</title>
+  <dc:creator>Karuu </dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2024-12-06-guida-per-chi-si-sente-sopraffatto/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><em>Traduzione di un articolo di Karuu, pubblicata con il suo permesso. Leggi l’<a href="https://karuu.substack.com/p/solo-rpgs-a-guide-for-the-overwhelmed">originale in inglese</a>.</em></p>
+<section id="sono-nuovo-ai-gdr-solitari-come-faccio-a-iniziare-davvero" class="level2">
+<h2 class="anchored" data-anchor-id="sono-nuovo-ai-gdr-solitari-come-faccio-a-iniziare-davvero">“Sono nuovo ai GDR solitari, come faccio a iniziare davvero?”</h2>
+<p>Questa è una delle domande più frequenti nel mondo dei GDR solitari. La si legge ogni giorno su Reddit o nei commenti ai video sui giochi di ruolo su YouTube. L’interesse è forte, ma il percorso per iniziare non è sempre così chiaro come si vorrebbe.</p>
+<p>Ti riconosci in questa situazione? Magari hai scaricato o acquistato un sistema di gioco o un supplemento perché lo consigliavano tutti, oppure ti sei addentrato nel mondo degli emulatori di master, come <em>Mythic</em>. Forse hai persino comprato un mazzo di oracoli, come il <em>Game Master’s Apprentice</em>. Hai letto le regole, ti sei preparato ed eri entusiasta… ma ora sei di fronte a una scheda del personaggio e qualche risultato generato da una tabella dell’oracolo, e tutto ciò che ti dicono è: “inizia la tua avventura!”. Oppure, peggio ancora, sei davanti a un quaderno vuoto, con la creatività che sembra svanita e non hai idea di <em>come</em> partire in modo significativo. Frustrazione, forse persino scoraggiamento. Ma non preoccuparti: la soluzione è fare un passo indietro e porti una domanda fondamentale.</p>
+</section>
+<section id="cosa-vuoi-davvero-ottenere-da-questa-esperienza" class="level2">
+<h2 class="anchored" data-anchor-id="cosa-vuoi-davvero-ottenere-da-questa-esperienza">“Cosa vuoi davvero ottenere da questa esperienza?”</h2>
+<p>Non è solo una questione filosofica: è il punto di partenza. Se stai approcciando i GDR solitari perché il tuo gruppo di gioco regolare cancella sempre le sessioni e cerchi un’alternativa per colmare quel vuoto sociale, potresti rimanere deluso. I GDR solitari sono straordinari in molti aspetti, ma non potranno mai sostituire l’energia di una sessione di gruppo.</p>
+<p>Se invece ti entusiasma la sfida meccanica dei GDR o la gioia pura di creare storie e mondi, anche solo per te stesso, allora sei nel posto giusto.</p>
+<p>Molti giocatori si bloccano davanti a decisioni creative aperte. Magari ti sei ritrovato con <em>Ironsworn</em> a fissare i prompt che ti chiedono di “creare un incidente scatenante”, sentendo crescere l’ansia. Oppure i risultati delle tabelle casuali non ti danno abbastanza struttura per far partire la tua creatività. È normale. Potresti trovarti più a tuo agio con un dungeon crawler solitario che offre obiettivi chiari e una struttura solida.</p>
+<p>Al contrario, se trovi tediosa la contabilità di combattimenti e dungeon e vuoi concentrarti sulla narrazione, potresti preferire giochi che puntano sullo sviluppo del personaggio e sulla storia.</p>
+</section>
+<section id="come-posso-capire-cosa-mi-piace" class="level2">
+<h2 class="anchored" data-anchor-id="come-posso-capire-cosa-mi-piace">“Come posso capire cosa mi piace?”</h2>
+<p>Ecco alcune domande che possono aiutarti a scoprirlo:</p>
+<ol type="1">
+<li>Quando leggi libri fantasy o guardi film, ti interessa di più il viaggio personale dei personaggi o l’azione mozzafiato?</li>
+<li>Nei videogiochi, preferisci esplorare mondi aperti o seguire missioni ben definite?</li>
+<li>Ti diverte improvvisare la personalità di un personaggio o ottimizzarne le statistiche?</li>
+</ol>
+<p>Chi ama i giochi di gruppo per il loro storytelling sociale potrebbe scoprire di preferire giochi solitari più meccanici, che offrono una sfida diversa. Al contrario, un appassionato di miniature tattiche potrebbe amare la libertà della narrazione pura, senza un pubblico a cui rispondere.</p>
+<p>L’obiettivo è trovare uno stile di gioco che sia comodo per te, senza limitare la tua creatività o il tuo divertimento. Se fatichi con un gioco narrativo, provare qualcosa di più strutturato non è “arrendersi”: è trovare ciò che ti diverte. Allo stesso modo, se meccaniche rigide ti annoiano, non sentirti obbligato a seguirle solo perché popolari.</p>
+</section>
+<section id="quali-tipi-di-giochi-solitari-esistono" class="level2">
+<h2 class="anchored" data-anchor-id="quali-tipi-di-giochi-solitari-esistono">“Quali tipi di giochi solitari esistono?”</h2>
+<p>Non c’è una classificazione ufficiale, ma esistono alcune categorie comuni. Ecco le principali:</p>
+<ul>
+<li><strong>Giochi narrativi</strong>: come <em>Ironsworn</em>, mettono al centro la narrazione. Ti danno strumenti per creare e scoprire la tua storia mentre giochi, un po’ come scrivere creativamente con l’aiuto dei dadi per aggiungere colpi di scena.</li>
+<li><strong>Giochi procedurali</strong>: come <em>Four Against Darkness</em>, sono strutturati e metodici. Funzionano quasi come giochi da tavolo in solitaria, con obiettivi chiari e regole precise. Ideali per chi cerca una direzione netta.</li>
+<li><strong>Giochi diaristici</strong>: si concentrano sulla scrittura e sullo sviluppo del personaggio, spesso in forma di diario o appunti. Sono meno basati sui dadi e più focalizzati sull’introspezione guidata.</li>
+<li><strong>Giochi con oracoli</strong>: si basano su domande e interpretazione delle risposte. <em>Mythic</em> è l’esempio più famoso: poni una domanda, ottieni una risposta, e costruisci la storia attorno a essa. Possono essere usati da soli o combinati con altri sistemi.</li>
+<li><strong>Giochi Rules Lite o OSR</strong>: come <em>DCC</em>, <em>Scarlet Heroes</em> o <em>Shadowdark</em>, combinano meccaniche tradizionali con aggiunte per il gioco in solitaria. Spesso familiari per chi proviene da esperienze di gruppo.</li>
+</ul>
+<p>Questi sono solo alcuni esempi. Molti giochi combinano elementi di più categorie, e l’importante è trovarne uno che si adatti al tuo stile di gioco e ai tuoi obiettivi.</p>
+<p>Spero che questa guida aiuti a fare chiarezza su quale tipo di esperienza cercare in un GDR solitario. Se ti riconosci in quanto detto o hai già un’idea chiara, sei già avanti rispetto a tanti principianti. Non lasciarti guidare solo dalla popolarità di un gioco: scegli quello che si adatta meglio alle tue preferenze e lascia che la tua esperienza si evolva naturalmente.</p>
+<p>La bellezza del gioco solitario è che puoi adattarti, sperimentare e crescere al tuo ritmo. Parti da ciò che ti sembra comodo e goditi il viaggio. Il tuo stile personale si svilupperà col tempo. Buon divertimento!</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Per cominciare</category>
+  <guid>https://ruolatorisolitari.it/articoli/2024-12-06-guida-per-chi-si-sente-sopraffatto/</guid>
+  <pubDate>Fri, 06 Dec 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Il paradosso vincente: quando il metagame diventa necessario nel GDR solitario</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2024-11-17-metagame/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Nel gioco di gruppo il <a href="https://orizzontigdr.it/2024/11/17/il-metagame-nei-gdr-un-falso-problema/">metagame</a> è spesso visto come un difetto: il giocatore usa informazioni che il personaggio non ha. Nel gioco solitario la stessa persona fa il Game Master e il giocatore, quindi il metagame è inevitabile. È anche lo strumento con cui gestisci la storia e la sorpresa.</p>
+<section id="il-metagame-come-strumento-narrativo" class="level2">
+<h2 class="anchored" data-anchor-id="il-metagame-come-strumento-narrativo">Il metagame come strumento narrativo</h2>
+<section id="gli-oracoli" class="level3">
+<h3 class="anchored" data-anchor-id="gli-oracoli">Gli oracoli</h3>
+<p>Quando usi un oracolo o una tabella casuale prendi decisioni che il personaggio non può prendere:</p>
+<ul>
+<li><strong>quando consultarlo,</strong> per aggiungere incertezza o chiarire un punto della trama;</li>
+<li><strong>come interpretare il risultato,</strong> in base al contesto e a ciò che è successo finora;</li>
+<li><strong>se accettarlo o reinterpretarlo,</strong> a seconda dell’esperienza che vuoi.</li>
+</ul>
+</section>
+<section id="la-sorpresa" class="level3">
+<h3 class="anchored" data-anchor-id="la-sorpresa">La sorpresa</h3>
+<p>Sei sempre tu a scegliere i meccanismi che possono sorprenderti: mazzi di eventi, incontri casuali, regole per i colpi di scena. Li metti in gioco da narratore e ne subisci gli effetti da giocatore.</p>
+</section>
+</section>
+<section id="la-doppia-coscienza" class="level2">
+<h2 class="anchored" data-anchor-id="la-doppia-coscienza">La “doppia coscienza”</h2>
+<p>Chi gioca da solo pensa sia come il personaggio sia come il narratore. Questa doppia coscienza è una caratteristica del formato e richiede tre cose:</p>
+<ul>
+<li>sapere come una decisione può influire sul resto della storia;</li>
+<li>passare in fretta dal punto di vista del personaggio a quello del narratore;</li>
+<li>accettare che a volte i due ruoli si confondano.</li>
+</ul>
+</section>
+<section id="giochi-che-lo-prevedono-nelle-regole" class="level2">
+<h2 class="anchored" data-anchor-id="giochi-che-lo-prevedono-nelle-regole">Giochi che lo prevedono nelle regole</h2>
+<ul>
+<li><strong>Mythic GM Emulator:</strong> la Fate Chart dà risposte probabilistiche alle tue domande. Sei tu a formularle e a stabilire quanto è probabile il sì.</li>
+<li><strong>Ironsworn:</strong> il <em>momentum</em> ti permette di migliorare l’esito di un tiro. Decidi tu quando spenderlo.</li>
+<li><strong>The Solo Adventurer’s Toolbox:</strong> le tabelle forniscono spunti per eventi e sviluppi, che poi adatti alla tua trama.</li>
+</ul>
+</section>
+<section id="che-cosa-ci-guadagni" class="level2">
+<h2 class="anchored" data-anchor-id="che-cosa-ci-guadagni">Che cosa ci guadagni</h2>
+<ul>
+<li><strong>La direzione.</strong> Porti la storia verso ciò che ti interessa.</li>
+<li><strong>La difficoltà.</strong> Puoi regolarla durante la partita, se una sfida è troppo facile o troppo dura.</li>
+<li><strong>La coerenza.</strong> Conosci tutta la storia, quindi puoi collegare gli eventi ed evitare contraddizioni.</li>
+<li><strong>I personaggi.</strong> Ragionare sui loro obiettivi anche dall’esterno ti aiuta a definirli meglio.</li>
+</ul>
+</section>
+<section id="tecniche" class="level2">
+<h2 class="anchored" data-anchor-id="tecniche">Tecniche</h2>
+<section id="domande-sulle-scene" class="level3">
+<h3 class="anchored" data-anchor-id="domande-sulle-scene">Domande sulle scene</h3>
+<p>Prima di ogni scena poniti una domanda, per esempio: “Qual è l’obiettivo del personaggio?”. Ti dice su che cosa concentrarti e quando la scena è finita. Per le domande di cui non vuoi decidere la risposta usa un oracolo, e adatta il risultato a ciò che è già successo.</p>
+</section>
+<section id="gestione-dei-fili-narrativi" class="level3">
+<h3 class="anchored" data-anchor-id="gestione-dei-fili-narrativi">Gestione dei fili narrativi</h3>
+<p>Tieni una lista delle questioni irrisolte. Quando devi scegliere come proseguire, guardala e decidi quale riprendere: la trama principale o una sottotrama. Decidi anche quando seguire un piano e quando lasciar fare al caso.</p>
+</section>
+<section id="integrità-del-personaggio" class="level3">
+<h3 class="anchored" data-anchor-id="integrità-del-personaggio">Integrità del personaggio</h3>
+<p>Quando il personaggio agisce, chiediti se lo fa per le sue ragioni o perché fa comodo a te come narratore. Se la decisione è del narratore, trova un motivo valido anche per lui, oppure cambiala. Ogni tanto usa una regola o un tiro che possa contraddire le tue aspettative e mettere in crisi le sue convinzioni.</p>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Riflessioni</category>
+  <guid>https://ruolatorisolitari.it/articoli/2024-11-17-metagame/</guid>
+  <pubDate>Sun, 17 Nov 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>La diegesi nel gioco di ruolo</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2024-03-13-diegesi/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Un gruppo gioca un’avventura fantasy. I personaggi attraversano una foresta, incontrano dei banditi, decidono di attaccarli e, dopo un combattimento, li sconfiggono.</p>
+<p>Nel gioco di ruolo la <strong>diegesi</strong> comprende tutto ciò che appartiene alla storia e al mondo di gioco, <strong>sia narrato in modo esplicito sia implicito</strong>:</p>
+<ul>
+<li><strong>Eventi:</strong> l’incontro con i banditi, il combattimento, la vittoria.</li>
+<li><strong>Personaggi:</strong> i personaggi dei giocatori (PG) e quelli non giocanti (PNG), cioè i banditi.</li>
+<li><strong>Luoghi:</strong> la foresta.</li>
+<li><strong>Oggetti:</strong> le armi e le armature.</li>
+</ul>
+<p>Fanno parte della diegesi anche gli elementi che si deducono dal contesto. In questo caso possiamo dedurre che:</p>
+<ul>
+<li>i banditi attaccano i viaggiatori per derubarli;</li>
+<li>la foresta è un luogo pericoloso;</li>
+<li>i personaggi sanno combattere.</li>
+</ul>
+<p>Una diegesi coerente permette ai giocatori di capire come funziona il mondo e di ragionare come se fossero lì.</p>
+<section id="gli-elementi-non-diegetici" class="level2">
+<h2 class="anchored" data-anchor-id="gli-elementi-non-diegetici">Gli elementi non diegetici</h2>
+<p>Sono <strong>non diegetici</strong> gli elementi che stanno fuori dalla storia e servono a gestire il gioco o a dare informazioni ai giocatori:</p>
+<ul>
+<li><strong>I dadi.</strong> Determinano l’esito di un’azione, ma i personaggi non li vedono.</li>
+<li><strong>La scheda del personaggio.</strong> Raccoglie abilità, caratteristiche e possedimenti. Nel mondo di gioco non esiste.</li>
+<li><strong>Le regole.</strong> I personaggi non le conoscono.</li>
+<li><strong>La voce del Narratore.</strong> Descrive il mondo e racconta gli eventi ai giocatori.</li>
+<li><strong>La musica di sottofondo.</strong> Crea atmosfera al tavolo, ma i personaggi non la sentono.</li>
+</ul>
+</section>
+<section id="la-diegesi-come-motore-del-gioco" class="level2">
+<h2 class="anchored" data-anchor-id="la-diegesi-come-motore-del-gioco">La diegesi come motore del gioco</h2>
+<p>Si può giocare partendo dalla situazione, prima che dai tiri di dado e dalle schede. Servono tre cose.</p>
+<p><strong>Un mondo comprensibile.</strong> Il Narratore descrive i luoghi con dettagli sensoriali, dà al mondo una storia e ne rispetta la logica interna.</p>
+<p><strong>Personaggi con una volontà.</strong> PG e PNG hanno personalità e motivazioni definite. I dialoghi e le azioni ne sono la conseguenza.</p>
+<p><strong>Scelte con conseguenze.</strong> Le decisioni dei giocatori cambiano il corso della storia, e il mondo reagisce in modo plausibile.</p>
+<p>Il conflitto mette in moto la situazione: tra personaggi, con l’ambiente o dentro il personaggio stesso. Anche il caso ha un ruolo, perché un imprevisto costringe a cambiare i piani e a improvvisare.</p>
+</section>
+<section id="lesempio-della-porta" class="level2">
+<h2 class="anchored" data-anchor-id="lesempio-della-porta">L’esempio della porta</h2>
+<p>Davanti a una porta chiusa, che cosa fa il personaggio? Dipende da diversi fattori:</p>
+<ul>
+<li><strong>Le caratteristiche.</strong> Un personaggio molto forte può pensare di sfondarla, uno intelligente può cercare la chiave.</li>
+<li><strong>Le abilità.</strong> Uno scassinatore proverà con la serratura.</li>
+<li><strong>La situazione.</strong> Se ci sono guardie nella stanza accanto, il rumore è un problema.</li>
+<li><strong>La personalità.</strong> Un impulsivo la prende a spallate, un cauto cerca un’altra strada.</li>
+</ul>
+<p>La scelta resta del giocatore. La scheda gli dà informazioni utili, ma non è un elenco delle azioni permesse e non sostituisce la diegesi.</p>
+<p>Due esempi di uso corretto:</p>
+<ul>
+<li>Il giocatore di un personaggio forte decide di sfondare la porta. Il Narratore chiede un tiro di dado per sapere se ci riesce.</li>
+<li>Il giocatore di un personaggio intelligente cerca un modo per entrare. Il Narratore descrive la porta, molto robusta, e gli fa notare che forse c’è un altro ingresso.</li>
+</ul>
+<p>In entrambi i casi il giocatore parte da ciò che vede nella situazione, poi decide.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Riflessioni</category>
+  <guid>https://ruolatorisolitari.it/articoli/2024-03-13-diegesi/</guid>
+  <pubDate>Wed, 13 Mar 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Ancora bluebooking</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2024-03-05-ancora-bluebooking/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Nella <a href="../../articoli/2023-11-01-bluebooking-e-gdrs/index.html">prima parte</a> abbiamo visto che cos’è il bluebooking e che cosa annotare. Qui passiamo alla pratica: con quali strumenti cominciare, come farne un’abitudine e che cosa fare quando la voglia cala.</p>
+<section id="gli-strumenti" class="level2">
+<h2 class="anchored" data-anchor-id="gli-strumenti">Gli strumenti</h2>
+<ul>
+<li><strong>Un quaderno</strong> dedicato al gioco.</li>
+<li><strong>Un programma di scrittura,</strong> come Google Docs, Microsoft Word o Scrivener.</li>
+<li><strong>Un programma per mappe mentali,</strong> come MindMeister o XMind, per vedere le relazioni tra eventi, personaggi e luoghi.</li>
+<li><strong>Un’app di note,</strong> come Evernote o OneNote, per segnare un’idea al volo durante la partita.</li>
+</ul>
+</section>
+<section id="come-iniziare" class="level2">
+<h2 class="anchored" data-anchor-id="come-iniziare">Come iniziare</h2>
+<ol type="1">
+<li><strong>Scegli un obiettivo.</strong> Vuoi approfondire il personaggio, documentare le avventure o provare scenari alternativi?</li>
+<li><strong>Scegli un formato.</strong> A mano o in digitale: valuta quanto è comodo da portare con te e quanto è facile da correggere.</li>
+<li><strong>Scegli un momento.</strong> Un’ora fissa del giorno o della settimana aiuta a prendere l’abitudine.</li>
+</ol>
+</section>
+<section id="che-cosa-scrivere" class="level2">
+<h2 class="anchored" data-anchor-id="che-cosa-scrivere">Che cosa scrivere</h2>
+<p><strong>Diari.</strong> Il personaggio racconta le proprie reazioni, i propri pensieri e i propri piani.</p>
+<p><strong>Lettere.</strong> Il personaggio scrive a un PNG, o ne riceve una risposta. È un buon modo per lavorare sulle relazioni.</p>
+<p><strong>Esplorazioni e combattimenti.</strong> Una cronaca dettagliata ti serve anche dopo, per ripensare a strategie e decisioni.</p>
+<p><strong>Scenari “e se…?”.</strong> Che cosa sarebbe successo se il personaggio avesse preso un’altra strada?</p>
+</section>
+<section id="come-farne-unabitudine" class="level2">
+<h2 class="anchored" data-anchor-id="come-farne-unabitudine">Come farne un’abitudine</h2>
+<ul>
+<li><strong>Sessioni brevi.</strong> Inizia con 15-30 minuti e aumenta solo se ne hai voglia. Anche dieci minuti al giorno bastano.</li>
+<li><strong>Prima o dopo la partita.</strong> Se scrivi subito, i dettagli sono ancora freschi.</li>
+<li><strong>Un posto tranquillo,</strong> senza distrazioni.</li>
+<li><strong>Niente perfezionismo.</strong> Alcune pagine non porteranno a nulla. Continua a scrivere.</li>
+</ul>
+<p>Prova anche a cambiare formato: se scrivi sempre diari, passa alle lettere, ai dialoghi o alle poesie. E se scrivendo emerge una direzione nuova per la storia, seguila.</p>
+</section>
+<section id="lavorare-sugli-scenari-alternativi" class="level2">
+<h2 class="anchored" data-anchor-id="lavorare-sugli-scenari-alternativi">Lavorare sugli scenari alternativi</h2>
+<ul>
+<li><strong>Cambia una decisione</strong> e immagina come sarebbero andate le cose. Spesso capisci meglio perché il personaggio ha scelto diversamente.</li>
+<li><strong>Guarda lontano.</strong> Che effetti avranno le sue azioni sul mondo tra un mese o tra dieci anni?</li>
+<li><strong>Datti una sfida.</strong> Scrivi un finale del tutto diverso per l’ultima avventura, o un incontro che non è mai avvenuto.</li>
+</ul>
+</section>
+<section id="le-difficoltà" class="level2">
+<h2 class="anchored" data-anchor-id="le-difficoltà">Le difficoltà</h2>
+<section id="nessuno-legge-quello-che-scrivi" class="level3">
+<h3 class="anchored" data-anchor-id="nessuno-legge-quello-che-scrivi">Nessuno legge quello che scrivi</h3>
+<p>Senza un gruppo manca il parere degli altri. Puoi rileggerti dopo qualche giorno e farti due domande: il personaggio si comporta in modo coerente? Come posso migliorare questa storia? Aiuta anche avere un obiettivo narrativo chiaro, con cui confrontare quello che hai scritto. Per consigli e ispirazione ci sono i forum, i gruppi di scrittura e i libri di scrittura creativa.</p>
+</section>
+<section id="la-motivazione-cala" class="level3">
+<h3 class="anchored" data-anchor-id="la-motivazione-cala">La motivazione cala</h3>
+<p>Cambia tecnica, oppure datti un compito: un certo numero di pagine, o un aspetto nuovo del personaggio ogni settimana. Se ti serve, concediti una ricompensa quando lo completi. Soprattutto, non trattare il bluebooking come un compito da finire: è tempo passato con il tuo personaggio.</p>
+</section>
+</section>
+<section id="tre-esempi" class="level2">
+<h2 class="anchored" data-anchor-id="tre-esempi">Tre esempi</h2>
+<section id="il-diario-di-aelar" class="level3">
+<h3 class="anchored" data-anchor-id="il-diario-di-aelar">Il diario di Aelar</h3>
+<p>Aelar è un ranger elfo che viaggia da solo nelle terre selvagge. Dopo ogni sessione il giocatore scrive una pagina di diario in prima persona: i pericoli incontrati, le creature, i PNG, i pensieri della sera.</p>
+<p>Con il diario il giocatore ricostruisce il passato di Aelar e i suoi conflitti interni. Le pagine diventano poi una fonte di idee per le avventure successive.</p>
+</section>
+<section id="le-lettere-di-marwyn" class="level3">
+<h3 class="anchored" data-anchor-id="le-lettere-di-marwyn">Le lettere di Marwyn</h3>
+<p>Marwyn è un mago in cerca di antichi manufatti. Il giocatore documenta il viaggio con le lettere che Marwyn scrive al suo vecchio mentore: scoperte, luoghi, ostacoli, riflessioni.</p>
+<p>Le lettere fanno emergere il passato del mago e il suo rapporto con il mentore. Il giocatore ne ricava anche spunti per le trame future.</p>
+</section>
+<section id="la-trasformazione-di-thalia" class="level3">
+<h3 class="anchored" data-anchor-id="la-trasformazione-di-thalia">La trasformazione di Thalia</h3>
+<p>Thalia è una ladra dal passato torbido in cerca di redenzione. Il giocatore alterna pagine di diario e descrizioni dei momenti decisivi, sia i successi sia i fallimenti.</p>
+<p>Rileggendo le note, il giocatore vede come Thalia sta cambiando e ne tiene conto quando deve scegliere che cosa farle fare.</p>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Tecniche</category>
+  <guid>https://ruolatorisolitari.it/articoli/2024-03-05-ancora-bluebooking/</guid>
+  <pubDate>Tue, 05 Mar 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Oltre i dadi: sbloccare il GDRS per i principianti</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2024-02-26-oltre-i-dadi/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>I giochi di ruolo solitari (GDRS) si imparano giocando. La prima volta che ho avuto davanti un manuale di GDRS avevo mille dubbi. Che cosa faccio se succede qualcosa che le regole non prevedono? Come gestisco insieme la narrazione e i dadi? Quale libro di tabelle mi servirà al tavolo?</p>
+<p>Poi ho iniziato a giocare, e a ogni sessione andava un po’ meglio. Ho fatto errori, e sono serviti anche quelli. Ho imparato che non esiste un modo sbagliato di giocare, se ti stai divertendo.</p>
+<p>Le regole e le guide sono utili, ma il GDRS si capisce quando prendi decisioni per il tuo personaggio e vedi che cosa succede.</p>
+<section id="tornare-un-attimo-bambini" class="level2">
+<h2 class="anchored" data-anchor-id="tornare-un-attimo-bambini">Tornare un attimo bambini</h2>
+<p>Da bambini molti di noi hanno giocato con le figurine. Passavamo ore a inventare storie in cui ognuna aveva un ruolo, una missione, un nemico. Era già gioco di ruolo.</p>
+<p>Quella capacità di trasformare un tavolo disordinato in un campo di battaglia è la stessa che ti serve adesso. Nel GDRS non ci sono compagni o un narratore che descrivano la scena: sei tu a immaginare i dettagli e le conseguenze delle tue azioni. La prossima volta che ti siedi a giocare, ripensa a quei pomeriggi. Hai già quello che ti serve.</p>
+<section id="buttati" class="level3">
+<h3 class="anchored" data-anchor-id="buttati">Buttati</h3>
+<p>Il passo più importante è iniziare. Scegli un regolamento che ti piace e che ti sembra accessibile. Se è la tua prima esperienza con i GDR, prendi un gioco leggero, che si impara in fretta e ti lascia pensare alla storia.</p>
+<p>Le regole non devono fermarti. Se ne dimentichi una, decidi al volo e vai avanti: la cercherai dopo.</p>
+<p>Parti da una scena semplice. Il tuo personaggio entra in una rovina in cerca di un tesoro, o si trova davanti un vecchio rivale. Non ti serve altro. Prendi i dadi, apri il quaderno e gioca.</p>
+</section>
+</section>
+<section id="visualizzazione-e-immedesimazione" class="level2">
+<h2 class="anchored" data-anchor-id="visualizzazione-e-immedesimazione">Visualizzazione e immedesimazione</h2>
+<p>Immaginare la scena e mettersi nei panni del personaggio sono abilità che si allenano. Ecco cinque esercizi:</p>
+<ol type="1">
+<li><strong>Il diario del personaggio.</strong> Prima o dopo la sessione, scrivi poche righe dal suo punto di vista. Che cosa pensa di ciò che è successo? Di che cosa ha paura?</li>
+<li><strong>La mappa mentale.</strong> Disegna, o immagina, il luogo dell’avventura. Dov’è il personaggio? Com’è la taverna, che rumore fa il mercato, che odore ha la foresta?</li>
+<li><strong>I dialoghi immaginari.</strong> Fallo parlare con un PNG, un’entità, perfino con un oggetto magico. Come reagisce a una provocazione?</li>
+<li><strong>Un senso alla volta.</strong> Per ogni scena concentrati su uno dei cinque sensi. Che cosa sente? Che odore c’è?</li>
+<li><strong>Una breve meditazione.</strong> Prima di iniziare, immagina di passare dalla stanza in cui sei al mondo di gioco. Ti aiuta a staccare dal resto della giornata.</li>
+</ol>
+</section>
+<section id="giochi-da-tavolo-e-giochi-di-ruolo" class="level2">
+<h2 class="anchored" data-anchor-id="giochi-da-tavolo-e-giochi-di-ruolo">Giochi da tavolo e giochi di ruolo</h2>
+<p>Se vieni dai giochi da tavolo, la differenza più grande è la libertà d’azione.</p>
+<p><strong>Le regole.</strong> In un gioco da tavolo le regole stabiliscono quali mosse puoi fare. In un gioco di ruolo ti aiutano a capire che cosa succede quando provi a fare qualcosa, anche se nessuno l’aveva prevista.</p>
+<p><strong>Il percorso.</strong> In un gioco da tavolo di solito sai come si arriva alla fine. In un GDRS il percorso dipende dalle tue scelte, dalle reazioni del mondo e dai dadi.</p>
+<p><strong>L’obiettivo.</strong> Molti giochi da tavolo sono competitivi: si vince o si perde. In un GDRS cerchi di superare gli ostacoli e di portare avanti la storia del personaggio. Nessuno ti batte.</p>
+</section>
+<section id="non-devi-recitare-per-nessuno" class="level2">
+<h2 class="anchored" data-anchor-id="non-devi-recitare-per-nessuno">Non devi recitare per nessuno</h2>
+<p>Per giocare di ruolo non serve essere bravi a improvvisare o a recitare. Alcuni video su YouTube danno questa impressione, perché chi li fa deve intrattenere un pubblico. Tu no.</p>
+<p>Quando giochi da solo nessuno ti guarda. Non devi fare le vocine né mettere in scena uno spettacolo. Conta che tu sappia che cosa vuole il tuo personaggio e che decida di conseguenza. Se poi le vocine ti divertono, falle.</p>
+<p>Questo toglie anche l’ansia da prestazione. Puoi sbagliare, tornare indietro, rifare una scena o lasciare una storia a metà. Sei tu a stabilire quando una partita è riuscita.</p>
+<p>Quindi prendi i dadi e comincia dalla prima scena.</p>
+<p><em>Questo tema è sviluppato nel libro <a href="https://ruolatorisolitari.itch.io/oltre-i-dadi">Oltre i dadi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Per cominciare</category>
+  <guid>https://ruolatorisolitari.it/articoli/2024-02-26-oltre-i-dadi/</guid>
+  <pubDate>Mon, 26 Feb 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Progettare avventure emergenti: una proposta di template</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-12-17-avventure-emergenti/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Secondo me la fiction emergente è l’essenza dell’avventura. La storia non è scritta prima: nasce dall’incontro tra i personaggi, l’ambientazione e le decisioni del game master.</p>
+<p>Come si prepara un’avventura di questo tipo? Vorrei presentare un template pensato principalmente da javest, che ha accolto parecchi input della comunità di Ruolatori Solitari. È uno schema da compilare con ambientazione, obiettivo, complicazione, fazioni, personaggi notevoli e luoghi.</p>
+<section id="che-cosa-rende-emergente-unavventura" class="level2">
+<h2 class="anchored" data-anchor-id="che-cosa-rende-emergente-unavventura">Che cosa rende emergente un’avventura</h2>
+<p>Il game master prepara la situazione di partenza. Da lì in poi la direzione dipende dalle scelte dei giocatori e dalle reazioni del mondo. Contano tre cose.</p>
+<p><strong>Le interazioni.</strong> Tra i personaggi, con l’ambiente, con i PNG. Ogni decisione, conversazione o conflitto può aprire un filo narrativo che nessuno aveva previsto.</p>
+<p><strong>L’improvvisazione.</strong> Improvvisare significa rispondere in modo coerente a ciò che cambia. Vale per il game master e per i giocatori.</p>
+<p><strong>La reattività.</strong> Le azioni dei giocatori devono avere conseguenze, anche quando portano la storia lontano da dove il game master pensava di andare.</p>
+</section>
+<section id="il-template" class="level2">
+<h2 class="anchored" data-anchor-id="il-template">Il template</h2>
+<pre><code>Avventura: [titolo]
+
+Ambientazione: [breve descrizione]
+
+Obiettivo dell'avventura: [una frase]
+
+Complicazione: [una frase]
+
+Fazioni: [5]
+
+1.  [Nome]: [breve descrizione]
+2.  ...
+
+Personaggi notevoli: [5]
+
+1.  [Nome]: [breve descrizione]
+2.  ...
+
+Luoghi principali: [10]
+
+1.  [Nome]: [breve descrizione]
+2.  ...
+
+Committente della missione: [nome, motivazione e obiettivo in una breve frase]
+
+Antagonista: [nome, motivazione e obiettivo in una breve frase]
+
+Minion: [nome e descrizione]
+
+Situazioni nei luoghi principali: [una per ciascuno dei 10 luoghi]
+
+1.  [Nome del luogo]
+
+    -   Descrizione: [che cosa si vede, si sente o si annusa in questo posto]
+    -   Personaggio/Fazione: [che cosa sta facendo lì un personaggio notevole
+        o una fazione, oppure che cosa chiede ai presenti]
+    -   Sfida/Trappola: [una sfida, una trappola o una connessione con un altro
+        luogo o un'altra fazione]
+2.  ...</code></pre>
+</section>
+<section id="come-compilarlo" class="level2">
+<h2 class="anchored" data-anchor-id="come-compilarlo">Come compilarlo</h2>
+<section id="ambientazione" class="level3">
+<h3 class="anchored" data-anchor-id="ambientazione">Ambientazione</h3>
+<p>Non serve una bibbia di centinaia di pagine. Bastano poche suggestioni, il riferimento a un’opera che i partecipanti conoscono o una lista di fatti notevoli sul mondo. Il game master lavora meno e i giocatori hanno spazio per aggiungere le proprie idee.</p>
+</section>
+<section id="obiettivo-e-complicazione" class="level3">
+<h3 class="anchored" data-anchor-id="obiettivo-e-complicazione">Obiettivo e complicazione</h3>
+<p>L’obiettivo dà la direzione iniziale: ritrovare un artefatto, salvare un regno, risolvere un mistero, raggiungere un traguardo personale.</p>
+<p>La complicazione è ciò che si mette in mezzo: un antagonista, un conflitto interno al gruppo, un dilemma morale, la conseguenza inattesa di un’azione precedente. Per introdurre altre complicazioni durante il gioco consiglio vivamente di preparare una tabella di eventi da tirare all’occorrenza.</p>
+</section>
+<section id="fazioni-e-personaggi-notevoli" class="level3">
+<h3 class="anchored" data-anchor-id="fazioni-e-personaggi-notevoli">Fazioni e personaggi notevoli</h3>
+<p>Dai a ogni fazione un obiettivo, una motivazione e un metodo diversi dalle altre: i conflitti nasceranno da soli. I personaggi notevoli hanno i propri piani e possono diventare alleati o nemici, a seconda di come si comportano i giocatori.</p>
+</section>
+<section id="luoghi-principali" class="level3">
+<h3 class="anchored" data-anchor-id="luoghi-principali">Luoghi principali</h3>
+<p>Sono i posti in cui può succedere qualcosa: una città nascosta, un tempio antico, una taverna rumorosa. Ognuno deve essere riconoscibile e avere un motivo per cui i personaggi vorrebbero andarci.</p>
+</section>
+<section id="committente-e-antagonista" class="level3">
+<h3 class="anchored" data-anchor-id="committente-e-antagonista">Committente e antagonista</h3>
+<p>Il committente dà la spinta iniziale, l’antagonista vi si oppone. Scrivi per entrambi che cosa vogliono e perché.</p>
+</section>
+<section id="minion" class="level3">
+<h3 class="anchored" data-anchor-id="minion">Minion</h3>
+<p>Sono gli avversari minori. Possono essere una minaccia fisica, ma anche un ostacolo da aggirare o un dilemma: che cosa fai di un nemico che si arrende?</p>
+</section>
+</section>
+<section id="creare-le-situazioni" class="level2">
+<h2 class="anchored" data-anchor-id="creare-le-situazioni">Creare le situazioni</h2>
+<p>Quando compili le situazioni, collega tra loro le parti del template. Una fazione è interessata a uno dei luoghi; un personaggio notevole ha un passato legato a un altro.</p>
+<p>Cinque esempi:</p>
+<ol type="1">
+<li><strong>La taverna segreta.</strong> In una taverna nascosta sotto la città i giocatori incontrano un membro di una fazione, che ha informazioni o una missione secondaria da offrire. Un passaggio segreto porta a un’altra zona.</li>
+<li><strong>Il tempio dimenticato.</strong> Per ottenere l’artefatto che una fazione rivale desidera bisogna decifrare antichi geroglifici e superare le trappole.</li>
+<li><strong>Il bosco incantato.</strong> Tra magie antiche e creature mitiche si nasconde un personaggio notevole in fuga, che custodisce un segreto.</li>
+<li><strong>La fortezza in rovina.</strong> Un gruppo di minion la presidia. Chi riesce a entrare può scoprire qualcosa sull’antagonista.</li>
+<li><strong>Il mercato affollato.</strong> Si contratta con i mercanti, si raccolgono voci, si sventa un furto. Le fazioni sono tutte presenti.</li>
+</ol>
+<p>Non esiste un modo giusto di usare questo template. Adattatelo al vostro stile, al vostro mondo e alle vostre storie.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Tecniche</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-12-17-avventure-emergenti/</guid>
+  <pubDate>Sun, 17 Dec 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Come un personaggio agisce: le funzioni diverse dell’oracolo e delle abilità</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-16-come-un-personaggio-agisce/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Nei GDR solitari capita di lasciare all’oracolo anche le azioni del personaggio. Ma se è l’oracolo a decidere, quanto controllo resta al giocatore?</p>
+<p>La risposta sta nel ruolo dell’oracolo: serve a stabilire le reazioni del mondo. Come nel gioco di gruppo, il giocatore ha il pieno controllo del proprio personaggio ed è lui a sceglierne le azioni.</p>
+<p>L’oracolo è lo strumento con cui deleghi una parte dell’autorità del master, così da evitare decisioni arbitrarie. Le azioni del personaggio, invece, seguono la logica della situazione e non dovrebbero essere casuali. L’incertezza entra in due punti: com’è fatto l’ambiente e come si apre la scena. Entrambi si possono determinare, almeno in parte, con strumenti casuali come le tabelle di ispirazione.</p>
+<p>Immagina un dungeon. La struttura delle stanze, il numero di uscite, le porte bloccate, gli incontri, gli indizi: tutto questo si può generare a caso, e così anche i profumi, l’atmosfera e la luce. Una volta stabilito il quadro, il personaggio si comporta in modo coerente con le sue caratteristiche e con il carattere che gli hai dato.</p>
+<p>Questa coerenza non dipende dalle prove di abilità. Il guerriero e il ladro non agiscono a caso. Le abilità servono a stabilire quanto è sicuro l’esito di un’azione quando il personaggio è sotto pressione.</p>
+<p>Per esempio, un ladro inseguito da un mostro rischia di finire in una trappola, anche se è abile. In quel momento usi l’abilità per vedere se riesce a evitarla: il ladro reagisce d’istinto, e il tiro ti dice se l’istinto basta.</p>
+<p>L’oracolo decide invece che cosa fanno i PNG e i mostri, o se scatta una trappola che non potevi prevedere. Non decide che cosa fa il tuo personaggio.</p>
+<p>Un guerriero davanti a un pericolo che può affrontare non scappa. Un ladro, più incline a muoversi di nascosto, cercherà di evitare lo scontro. Per saperlo non serve un oracolo: basta conoscere il personaggio.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Tecniche</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-16-come-un-personaggio-agisce/</guid>
+  <pubDate>Thu, 16 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Il giocatore sciamano: tecniche divinatorie per esplorare altri mondi</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-15-giocatore-sciamano/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Chi gioca da solo è master e giocatore, artefice e spettatore della propria storia. Un po’ come uno sciamano, viaggia in altri mondi e torna con qualcosa da raccontare.</p>
+<p>In questo articolo presentiamo alcune tecniche per trovare idee: visualizzazione, meditazione, scrittura automatica, disegno e interpretazione dei simboli. Nessuna serve a prevedere il futuro.</p>
+<section id="visualizzazione-creativa" class="level2">
+<h2 class="anchored" data-anchor-id="visualizzazione-creativa">Visualizzazione creativa</h2>
+<p>Prenditi qualche minuto per immaginare un ambiente, un personaggio o un oggetto con il maggior numero possibile di dettagli. Se visualizzi la casa di un PNG, guarda i mobili, gli oggetti, la disposizione delle stanze. Se visualizzi uno sconosciuto, osserva il viso e i vestiti. Poi porta nella partita i dettagli che ti hanno colpito.</p>
+<p>Ecco sette esercizi:</p>
+<ol type="1">
+<li><strong>La carta delle possibilità.</strong> Prepara un mazzo di carte con luoghi, personaggi, oggetti magici ed eventi. Pescane alcune e inventa una trama che le contenga tutte.</li>
+<li><strong>L’esplorazione sensoriale.</strong> Chiudi gli occhi e immagina un luogo fantastico. Concentrati su suoni, odori e temperatura. Costruisci una trama a partire da queste sensazioni.</li>
+<li><strong>Il conflitto inaspettato.</strong> Due personaggi importanti sono in disaccordo su qualcosa di fondamentale. Che cosa decidono di fare, e che cosa ne consegue?</li>
+<li><strong>Il viaggio nel tempo.</strong> Vai con la mente nel passato o nel futuro del tuo mondo. Quale evento passato pesa ancora sul presente? A che cosa porteranno le azioni di oggi?</li>
+<li><strong>La sfida etica.</strong> Metti il protagonista davanti a una decisione morale difficile e segui le conseguenze di ogni scelta.</li>
+<li><strong>L’elemento insolito.</strong> Scegli un oggetto o una creatura bizzarra e chiediti come cambia il mondo che gli sta intorno.</li>
+<li><strong>L’ambiente estremo.</strong> Una città sospesa tra le nuvole, un regno sottomarino. Quali problemi si incontrano solo lì?</li>
+</ol>
+</section>
+<section id="meditazione-guidata" class="level2">
+<h2 class="anchored" data-anchor-id="meditazione-guidata">Meditazione guidata</h2>
+<p>Una musica rilassante e qualche istruzione aiutano a mettere da parte i pensieri della giornata. Per esempio: “Rilassati e lascia arrivare le idee… Osserva senza giudicare i pensieri e le immagini che affiorano…”. Bastano 5-10 minuti.</p>
+<p>Puoi usare la meditazione anche per un problema preciso, come inventare uno scenario o un nemico:</p>
+<ol type="1">
+<li><strong>Prepara il luogo.</strong> Scegli un posto tranquillo e una posizione comoda. Se vuoi, metti un po’ di musica.</li>
+<li><strong>Rilassati.</strong> Concentrati sul respiro e lascia andare la tensione.</li>
+<li><strong>Guida l’immaginazione.</strong> “Visualizza un luogo del tuo mondo di gioco. Che cosa vedi? Chi incontri?”</li>
+<li><strong>Accogli tutto.</strong> Non censurare nulla, anche se sembra strano.</li>
+<li><strong>Prendi appunti.</strong> Appena finisci, scrivi ciò che hai visto, prima di dimenticarlo.</li>
+<li><strong>Scegli.</strong> Rileggi le note con calma e porta nella storia gli spunti migliori.</li>
+</ol>
+</section>
+<section id="scrittura-automatica" class="level2">
+<h2 class="anchored" data-anchor-id="scrittura-automatica">Scrittura automatica</h2>
+<p>Scrivi per 5-10 minuti tutto ciò che ti passa per la testa a proposito della campagna, senza fermarti e senza correggere. Funziona meglio dopo una fase di rilassamento. Alla fine rileggi e sottolinea le idee utili.</p>
+</section>
+<section id="schizzi-e-disegni" class="level2">
+<h2 class="anchored" data-anchor-id="schizzi-e-disegni">Schizzi e disegni</h2>
+<p>Non serve saper disegnare. Anche uno scarabocchio può suggerire qualcosa. Puoi disegnare:</p>
+<ul>
+<li><strong>Luoghi:</strong> un tempio, un mercato, un vicolo buio. Bastano pochi tratti per fissare l’atmosfera.</li>
+<li><strong>Personaggi.</strong> La posa e l’espressione dicono qualcosa sul carattere.</li>
+<li><strong>Scene importanti:</strong> una svolta, una rivelazione, un momento di pericolo.</li>
+<li><strong>Simboli</strong> di fazioni, oggetti magici e luoghi. Se tornano spesso, legano tra loro le parti del mondo di gioco.</li>
+</ul>
+</section>
+<section id="leggere-i-simboli" class="level2">
+<h2 class="anchored" data-anchor-id="leggere-i-simboli">Leggere i simboli</h2>
+<p>Anche ciò che incontri durante la giornata può diventare materiale di gioco.</p>
+<ol type="1">
+<li><strong>Osserva.</strong> Nota un oggetto insolito, un segno, un evento inaspettato.</li>
+<li><strong>Collega.</strong> Chiediti che cosa potrebbe rappresentare nella tua campagna.</li>
+<li><strong>Crea i tuoi simboli.</strong> Un certo fiore può essere il segno di una divinità, o un buon auspicio.</li>
+<li><strong>Usa gli eventi casuali come agganci.</strong> Un incontro per strada può diventare l’inizio di un’avventura.</li>
+<li><strong>Fai caso a ciò che si ripete.</strong> Se un segno torna più volte, forse nasconde un filo narrativo.</li>
+</ol>
+<p>Tieni un registro dei simboli che trovi o inventi. Per ognuno, chiediti che significato ha per chi vive in quel mondo e come potrebbe entrare nella trama. Introducili un po’ alla volta.</p>
+<p><em>Questo articolo fa parte della serie <a href="../../articoli/2023-11-05-oracoli-e-presagi/index.html">Oracoli e Presagi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-15-giocatore-sciamano/</guid>
+  <pubDate>Wed, 15 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Il potere delle parole: domande, risposte intuitive e fiction emergente</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-13-potere-delle-parole/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Per giocare da soli bastano le parole. In questo articolo vediamo quattro tecniche che le usano per far emergere la storia: porre domande, ascoltare la prima risposta, dialogare con una guida interiore, interpretare parole pescate a caso.</p>
+<section id="porre-domande" class="level2">
+<h2 class="anchored" data-anchor-id="porre-domande">Porre domande</h2>
+<p>Puoi interrogarti su ciò che esiste già (“Qual è il segreto nel passato del mago?”, “Che cosa nasconde la cripta sigillata?”) o su ciò che potrebbe accadere (“Chi ostacolerà la missione?”, “Dove conduce il sentiero nel bosco?”).</p>
+<p>Usa domande aperte, senza una risposta già pronta. Qualche esempio:</p>
+<ul>
+<li><strong>PNG:</strong> “Qual è il suo desiderio più profondo?”, “Di che cosa ha paura?”</li>
+<li><strong>Luoghi:</strong> “Quali segreti nasconde questa città?”, “Che cosa si cela in fondo al dungeon?”</li>
+<li><strong>Oggetti magici:</strong> “Da dove viene quest’arma?”, “Chi la possedeva prima?”</li>
+<li><strong>Nemici:</strong> “Perché perseguita i personaggi?”, “Da dove trae il suo potere?”</li>
+<li><strong>Eventi:</strong> “Che cosa potrebbe complicare la missione?”</li>
+<li><strong>Futuro:</strong> “Quale rivelazione cambierà le sorti della storia?”</li>
+</ul>
+</section>
+<section id="ascoltare-la-prima-risposta" class="level2">
+<h2 class="anchored" data-anchor-id="ascoltare-la-prima-risposta">Ascoltare la prima risposta</h2>
+<p>Prendi la prima risposta che ti viene in mente, senza giudicarla o censurarla. Può sembrare bizzarra, ma spesso contiene un seme narrativo.</p>
+<ul>
+<li><strong>“Un liuto infranto.”</strong> I personaggi trovano il liuto rotto di un bardo scomparso. Sta succedendo qualcosa di sinistro.</li>
+<li><strong>“Un sentiero di bacche rosse.”</strong> Le bacche conducono a una radura segreta.</li>
+<li><strong>“Un vecchio faro.”</strong> È abbandonato. Dentro c’è un indizio per la missione, o l’ingresso di un sotterraneo.</li>
+<li><strong>“Il canto di una balena.”</strong> La balena comunica con i personaggi e il suo canto contiene indizi enigmatici.</li>
+</ul>
+</section>
+<section id="dialogare-con-la-propria-musa" class="level2">
+<h2 class="anchored" data-anchor-id="dialogare-con-la-propria-musa">Dialogare con la propria musa</h2>
+<p>Immagina di parlare con una parte di te creativa e visionaria, una sorta di musa interiore. Falle domande sulla campagna e ascolta che cosa risponde.</p>
+<p>Per esempio, chiedi: “Chi ostacola il viaggio del gruppo?”. La risposta potrebbe essere: “Una strega dal mantello di piume nere”. A quel punto tocca a te trasformarla in un PNG, con un nome, un obiettivo e un motivo per mettersi di traverso.</p>
+<p>Dare un volto a chi risponde aiuta a sospendere il giudizio: l’idea arriva da qualcun altro, e tu devi solo decidere come usarla.</p>
+</section>
+<section id="pescare-parole-a-caso" class="level2">
+<h2 class="anchored" data-anchor-id="pescare-parole-a-caso">Pescare parole a caso</h2>
+<p>Gli elenchi di parole da pescare a caso sono noti come “tabelle scintilla”. Tiri, leggi la parola e cerchi il modo di farla entrare nella situazione di gioco.</p>
+<p>“Tempesta” può essere una bufera che costringe i personaggi a ripararsi in un luogo che non avrebbero mai visitato. “Labirinto” può essere una sezione di cunicoli nel dungeon.</p>
+<p>Altri esempi:</p>
+<ul>
+<li><strong>“Specchio”.</strong> In una stanza del dungeon c’è uno specchio. Chi vi guarda dentro scorge una figura che chiede aiuto.</li>
+<li><strong>“Tempo”.</strong> In alcune zone del dungeon il tempo accelera, in altre rallenta.</li>
+<li><strong>“Musica”.</strong> Nella foresta si sente una musica che ipnotizza i personaggi e li conduce a un raduno di creature magiche.</li>
+<li><strong>“Statua”.</strong> Una statua animata pone enigmi e apre la strada a chi risponde correttamente.</li>
+<li><strong>“Cuore”.</strong> Per sconfiggere il cattivo bisogna distruggere il suo cuore, nascosto e protetto da incantesimi.</li>
+</ul>
+<p>La stessa parola dà risultati diversi a seconda di dove si trovano i personaggi. Per questo una buona tabella scintilla si può usare molte volte.</p>
+<p><em>Questo articolo fa parte della serie <a href="../../articoli/2023-11-05-oracoli-e-presagi/index.html">Oracoli e Presagi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-13-potere-delle-parole/</guid>
+  <pubDate>Mon, 13 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Un oracolo antico: l’I Ching e la generazione di trame emergenti</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-11-i-ching/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>L’I Ching, o “Libro dei Mutamenti”, è un testo divinatorio cinese che risale a più di 2500 anni fa. Si basa su 64 esagrammi, figure di sei linee intere o spezzate, ognuno con un significato simbolico.</p>
+<p>Anche in questo caso lo usiamo in chiave laica, senza alcun fine magico o predittivo. Un esagramma può suggerire uno sviluppo di trama, completare uno spunto generico o rispondere a una domanda.</p>
+<section id="come-funziona" class="level2">
+<h2 class="anchored" data-anchor-id="come-funziona">Come funziona</h2>
+<p>Per ottenere un esagramma si lanciano tre monete per sei volte: ogni lancio dà una linea, dal basso verso l’alto. Le linee intere (<em>yang</em>) rappresentano il principio attivo, quelle spezzate (<em>yin</em>) il principio ricettivo.</p>
+<p>Ogni esagramma ha un nome, un testo (la “sentenza”) e una serie di commenti. Descrive una situazione o un processo. Per esempio:</p>
+<ul>
+<li><strong>11, La Pace:</strong> armonia e ordine.</li>
+<li><strong>29, L’Abissale:</strong> un pericolo che si ripete.</li>
+<li><strong>42, L’Accrescimento:</strong> abbondanza e sviluppo.</li>
+<li><strong>47, L’Esaurimento:</strong> le forze mancano e bisogna resistere.</li>
+</ul>
+<p>I nomi cambiano a seconda della traduzione. Usa quelli dell’edizione che hai.</p>
+</section>
+<section id="generare-trame-e-dettagli" class="level2">
+<h2 class="anchored" data-anchor-id="generare-trame-e-dettagli">Generare trame e dettagli</h2>
+<p>Consulta l’I Ching e interpreta l’esagramma in base a ciò che sta succedendo.</p>
+<p>I personaggi cercano di decifrare la mappa di un tesoro. Esce il 44, Il Farsi Incontro: conoscono per caso un saggio che può aiutarli. Oppure stanno per attaccare una fortezza ed esce il 3, La Difficoltà Iniziale: il primo assalto va male.</p>
+<p>Altri esempi:</p>
+<ul>
+<li>Gli eroi si sono persi di vista. Esce il 13, La Compagnia tra Uomini: si ritrovano in modo rocambolesco.</li>
+<li>Il protagonista fugge da una città nemica. Esce il 53, Lo Sviluppo, un progresso lento ma costante: la fuga è piena di insidie, ma alla fine riesce.</li>
+<li>Bisogna scegliere tra due strade. Esce il 29, L’Abissale: una delle due attraversa una gola pericolosa.</li>
+<li>Il gruppo affronta un avversario. Esce il 15, La Modestia: chi sembrava poca cosa si rivela un osso duro.</li>
+<li>I personaggi arrivano in una città sconosciuta. Esce il 30, Il Fuoco, legato alla chiarezza: è una città luminosa, piena di studiosi e di scoperte.</li>
+</ul>
+</section>
+<section id="completare-uno-spunto" class="level2">
+<h2 class="anchored" data-anchor-id="completare-uno-spunto">Completare uno spunto</h2>
+<p>Puoi partire da una frase generica e lasciare che l’esagramma la definisca.</p>
+<ul>
+<li>“Il gruppo giunge in un nuovo luogo…” Esce il 16, L’Entusiasmo: è una terra piena di energia e di opportunità.</li>
+<li>“Il protagonista si imbatte in una misteriosa creatura…” Esce il 57, Il Mite, il vento che penetra ovunque: la creatura è invisibile e si insinua in ogni fessura.</li>
+<li>“L’arma ritrovata…” Esce il 18, il lavoro su ciò che è guasto: l’arma è rovinata da un potere incontrollabile, e qualcuno deve ripararla.</li>
+</ul>
+</section>
+<section id="quattro-esempi-con-le-linee-mutevoli" class="level2">
+<h2 class="anchored" data-anchor-id="quattro-esempi-con-le-linee-mutevoli">Quattro esempi con le linee mutevoli</h2>
+<p>Il lancio delle monete può produrre anche “linee mutevoli”, che hanno un testo proprio e aggiungono un dettaglio all’interpretazione. Ecco quattro situazioni, lette prima con il solo esagramma e poi con una linea mutevole.</p>
+<section id="il-villaggio-remoto" class="level3">
+<h3 class="anchored" data-anchor-id="il-villaggio-remoto">Il villaggio remoto</h3>
+<p><strong>Situazione:</strong> il protagonista giunge in un villaggio remoto.</p>
+<p><strong>Esagramma 53, Lo Sviluppo.</strong> La sentenza parla di una fanciulla che va in sposa, con esito fausto. Nel villaggio si sta per celebrare un matrimonio, e gli abitanti gli attribuiscono un’importanza particolare. Perché?</p>
+<p><strong>Linea mutevole: la sesta.</strong> Le oche selvatiche raggiungono le altezze e le loro piume servono per il rito. Per la cerimonia manca un ornamento sacro, che si trova solo in cima alla montagna. Chi andrà a prenderlo?</p>
+</section>
+<section id="la-foresta-misteriosa" class="level3">
+<h3 class="anchored" data-anchor-id="la-foresta-misteriosa">La foresta misteriosa</h3>
+<p><strong>Situazione:</strong> il gruppo esplora una foresta misteriosa.</p>
+<p><strong>Esagramma 22, La Grazia.</strong> La sentenza promette riuscita, ma solo nelle piccole cose. Il gruppo trova un luogo bellissimo e un piccolo vantaggio inaspettato. Che cosa nasconde tanta bellezza?</p>
+<p><strong>Linea mutevole: la prima.</strong> Qualcuno lascia la carrozza e prosegue a piedi. Al gruppo viene offerto un modo comodo per attraversare la foresta. Accettarlo sarebbe giusto?</p>
+</section>
+<section id="la-taverna" class="level3">
+<h3 class="anchored" data-anchor-id="la-taverna">La taverna</h3>
+<p><strong>Situazione:</strong> in una taverna decadente il protagonista cerca informazioni segrete.</p>
+<p><strong>Esagramma 31, L’Influenza.</strong> La sentenza parla di attrazione reciproca e di perseveranza. Qualcuno è disposto a parlare, ma prima vuole potersi fidare. Come farà il protagonista a conquistarlo?</p>
+<p><strong>Linea mutevole: la seconda.</strong> Muoversi troppo presto porta sfortuna, restare fermi porta fortuna. Se il protagonista insiste, l’informatore si spaventa. Saprà aspettare?</p>
+</section>
+<section id="la-grotta" class="level3">
+<h3 class="anchored" data-anchor-id="la-grotta">La grotta</h3>
+<p><strong>Situazione:</strong> i personaggi cercano un antico artefatto in una grotta.</p>
+<p><strong>Esagramma 39, L’Impedimento.</strong> La sentenza consiglia di cambiare direzione e di rivolgersi a una persona autorevole. La via è bloccata, e solo una certa persona sa come aggirare l’ostacolo. Chi è, e che cosa chiederà in cambio?</p>
+<p><strong>Linea mutevole: la prima.</strong> Andare avanti porta difficoltà, tornare indietro porta lode. I personaggi possono insistere o rinunciare per ora. Che cosa perdono se tornano indietro?</p>
+</section>
+</section>
+<section id="fare-domande" class="level2">
+<h2 class="anchored" data-anchor-id="fare-domande">Fare domande</h2>
+<p>Puoi usare l’I Ching anche come oracolo: poni una domanda aperta sulla storia e interpreta l’esagramma come risposta. Se il significato non ti dice niente, fermati sull’immagine o su una singola parola del testo. Per giocare basta uno spunto.</p>
+<p><em>Questo articolo fa parte della serie <a href="../../articoli/2023-11-05-oracoli-e-presagi/index.html">Oracoli e Presagi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-11-i-ching/</guid>
+  <pubDate>Sat, 11 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Le rune e il fato: incorporare gli arcani messaggi runici nella fiction</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-09-rune/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>La runomanzia usa l’alfabeto runico per investigare eventi passati o futuri. Come per i <a href="../../articoli/2023-11-07-tarocchi/index.html">Tarocchi</a>, qui la usiamo solo per giocare: peschi una runa, la interpreti nella situazione di gioco e ne ricavi un evento, un dettaglio o una risposta.</p>
+<section id="un-alfabeto-di-archetipi" class="level2">
+<h2 class="anchored" data-anchor-id="un-alfabeto-di-archetipi">Un alfabeto di archetipi</h2>
+<p>Le rune compaiono nelle iscrizioni su pietra, legno e osso dei popoli germanici e scandinavi. Oltre a essere un alfabeto, sono state associate a significati magici e divinatori.</p>
+<p>Ogni runa richiama un aspetto dell’esistenza: Fehu è la ricchezza materiale, Raidho il viaggio, Gebo il dono. Altre rimandano a elementi naturali, come l’acqua o il ghiaccio. Per la divinazione si usano soprattutto le 24 rune del fuþark antico.</p>
+<p>Alcuni esempi di interpretazione:</p>
+<ul>
+<li><strong>Algiz,</strong> l’alce, è la protezione. Un evento o un incontro mette al sicuro il protagonista.</li>
+<li><strong>Othila,</strong> la terra ancestrale, è l’appartenenza. Il personaggio torna nella sua terra d’origine o ritrova un familiare.</li>
+<li><strong>Uruz,</strong> il toro selvatico, è la forza. Il personaggio trova il coraggio di affrontare una prova difficile.</li>
+<li><strong>Perth</strong> è il fato. Introduce un elemento imprevedibile, come l’incontro con un PNG bizzarro.</li>
+<li><strong>Sowilo,</strong> il sole, è l’energia e il successo. Il personaggio ottiene una vittoria o completa una missione.</li>
+</ul>
+</section>
+<section id="generare-eventi-e-svolte" class="level2">
+<h2 class="anchored" data-anchor-id="generare-eventi-e-svolte">Generare eventi e svolte</h2>
+<p>Il personaggio è in missione segreta nelle terre selvagge e peschi Nauthiz, che indica ostacoli e limitazioni: una tempesta lo costringe a cambiare percorso e lo fa smarrire. Se invece sta affrontando una prova di coraggio ed esce Wunjo, la gioia, supera la prova e ne è fiero.</p>
+<p>Altri esempi:</p>
+<ul>
+<li>Il personaggio è impegnato in una trattativa complicata. Esce Ehwaz, il legame: trova un’intesa con l’interlocutore e i due raggiungono un compromesso.</li>
+<li>Il gruppo è bloccato da un enigma. Esce Ansuz, la saggezza: un anziano fornisce gli indizi che mancavano.</li>
+<li>Il protagonista è in viaggio. Esce Hagalaz, la tempesta e lo sconvolgimento: si smarrisce e si imbatte in rovine misteriose.</li>
+<li>Il personaggio è prigioniero e cerca una via di fuga. Esce Laguz, l’acqua: fugge seguendo un ruscello sotterraneo.</li>
+<li>Il gruppo affronta un nemico temibile. Esce Thurisaz, che associ al caos: durante lo scontro un imprevisto avvantaggia gli eroi.</li>
+</ul>
+</section>
+<section id="associazioni-libere" class="level2">
+<h2 class="anchored" data-anchor-id="associazioni-libere">Associazioni libere</h2>
+<p>Pesca due o più rune e cerca un legame tra i loro significati. Con Raidho (il viaggio) e Laguz (l’acqua) potresti ottenere:</p>
+<ul>
+<li>un viaggio attraverso mari sconosciuti;</li>
+<li>il naufragio della nave su cui viaggia il gruppo;</li>
+<li>un popolo che vive sulle rive di un lago leggendario;</li>
+<li>un passaggio segreto sotto le acque di un fiume.</li>
+</ul>
+<p>Lo stesso metodo funziona per inventare oggetti. Devi creare un manufatto magico e peschi Uruz (la forza), Tiwaz (la vittoria) ed Eihwaz (la tenacia). Potrebbe essere un’ascia di metallo meteoritico che dona una forza sovrumana, un elmo che garantisce la vittoria a chi lo indossa o uno scudo di rovere duro come l’acciaio.</p>
+</section>
+<section id="fare-domande-alle-rune" class="level2">
+<h2 class="anchored" data-anchor-id="fare-domande-alle-rune">Fare domande alle rune</h2>
+<p>Le rune funzionano anche da oracolo. Poni una domanda aperta e leggi la runa come risposta.</p>
+<p>“Che carattere ha il PNG che i personaggi stanno per incontrare?” Esce Jera, il raccolto e i cicli: è un contadino pacato e abitudinario.</p>
+<p>“Dove conduce il passaggio segreto?” Esce Raidho, il viaggio: è un tunnel che porta molto lontano, verso terre inesplorate.</p>
+<p>Non attribuiamo alle rune alcun potere predittivo. Le peschiamo come tireremmo un dado o una carta, per avere un’idea che da soli non avremmo avuto.</p>
+<p><em>Questo articolo fa parte della serie <a href="../../articoli/2023-11-05-oracoli-e-presagi/index.html">Oracoli e Presagi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-09-rune/</guid>
+  <pubDate>Thu, 09 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>I Tarocchi come motore narrativo</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-07-tarocchi/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>La cartomanzia usa il mazzo dei Tarocchi per predire il futuro o indagare aspetti nascosti del presente. In questo articolo la usiamo in chiave laica e ludica: peschi una carta e la interpreti come uno spunto per la tua partita in solitario.</p>
+<section id="il-vocabolario-dei-tarocchi" class="level2">
+<h2 class="anchored" data-anchor-id="il-vocabolario-dei-tarocchi">Il vocabolario dei Tarocchi</h2>
+<p>Un mazzo di Tarocchi ha di solito 78 carte. È nato nel XV secolo per giocare, e in seguito è stato usato anche per la divinazione. Le figure rappresentano archetipi e situazioni ricorrenti dell’esperienza umana.</p>
+<p>I 22 <strong>Arcani Maggiori</strong> raccontano le tappe fondamentali dell’esistenza: il Carro è il trionfo, la Torre un rovesciamento improvviso, la Morte la fine di un ciclo.</p>
+<p>Gli <strong>Arcani Minori</strong> si dividono in quattro semi: Bastoni, Coppe, Spade e Denari. Anche queste carte hanno significati precisi. Il 10 di Bastoni, per esempio, evoca la fatica e il peso delle responsabilità.</p>
+<p>Alcune interpretazioni possibili:</p>
+<ul>
+<li><strong>L’Appeso.</strong> Un momento di stallo. Il protagonista è davanti a un bivio e non riesce a scegliere.</li>
+<li><strong>Il Carro.</strong> Un successo. Il personaggio conclude una missione, supera una prova o riceve un’onorificenza.</li>
+<li><strong>Il Sole.</strong> Vitalità, gioia, buoni auspici. Una giornata serena durante il viaggio, o l’incontro con una guida benevola.</li>
+<li><strong>La Luna.</strong> Illusione e sogno. Il personaggio ha una visione premonitrice, o scopre un passaggio nascosto da un inganno.</li>
+</ul>
+</section>
+<section id="generare-trame-e-dettagli" class="level2">
+<h2 class="anchored" data-anchor-id="generare-trame-e-dettagli">Generare trame e dettagli</h2>
+<p>Pesca una carta e interpretala in base a ciò che sta succedendo.</p>
+<p>Il personaggio cerca erbe curative in un bosco e peschi la Torre: un fulmine abbatte un albero secolare, che crolla a pochi passi da lui. Se invece è alle prese con una missione diplomatica e peschi la Giustizia, riesce a mediare tra le parti e ottiene un accordo insperato.</p>
+<p>Altri esempi:</p>
+<ul>
+<li>Il personaggio è in viaggio verso una città. Esce il 3 di Coppe, i festeggiamenti: arriva nel mezzo di una fiera.</li>
+<li>Il protagonista è in prigione. Esce la Temperanza: stringe amicizia con una guardia, che lo aiuta a evadere.</li>
+<li>Il gruppo è allo sbando dopo una sconfitta. Esce il 2 di Spade, due volontà contrapposte: i compagni litigano e ognuno prende la propria strada.</li>
+<li>Il personaggio è ferito e cerca riparo nella foresta. Esce il 9 di Denari, il benessere materiale: trova una capanna abbandonata con provviste ancora buone.</li>
+<li>Il nemico sta per vincere. Esce la Ruota della Fortuna, un nuovo ciclo: arriva un alleato imprevisto.</li>
+</ul>
+</section>
+<section id="fare-domande-alle-carte" class="level2">
+<h2 class="anchored" data-anchor-id="fare-domande-alle-carte">Fare domande alle carte</h2>
+<p>Puoi anche porre una domanda aperta e leggere la carta come risposta.</p>
+<p>Stai creando il passato del tuo personaggio e ti chiedi: “Qual è stato l’evento più importante della sua infanzia?”. Peschi il 5 di Coppe, una perdita, e decidi che ha perso i genitori da bambino.</p>
+<p>Oppure ti chiedi: “Chi sarà il suo mentore?”. Esce l’Eremita, figura di saggezza e guida interiore, e inserisci un anziano druido disposto a insegnargli ciò che sa.</p>
+</section>
+<section id="larco-del-personaggio" class="level2">
+<h2 class="anchored" data-anchor-id="larco-del-personaggio">L’arco del personaggio</h2>
+<p>Con una serie di carte puoi tracciare le tappe principali della storia di un personaggio. Mettiamo di pescare, nell’ordine, il Matto, il Mago, l’Appeso, la Morte e il Mondo:</p>
+<ol type="1">
+<li><strong>Il Matto:</strong> l’inizio di un percorso, quando tutto è ancora possibile.</li>
+<li><strong>Il Mago:</strong> il personaggio incontra un maestro e scopre le proprie capacità.</li>
+<li><strong>L’Appeso:</strong> una crisi lo blocca.</li>
+<li><strong>La Morte:</strong> un ciclo si chiude.</li>
+<li><strong>Il Mondo:</strong> il personaggio trova il proprio posto.</li>
+</ol>
+<p>Hai la storia di qualcuno che parte, impara, si ferma e ne esce trasformato. I dettagli li decidi giocando.</p>
+</section>
+<section id="qualche-consiglio" class="level2">
+<h2 class="anchored" data-anchor-id="qualche-consiglio">Qualche consiglio</h2>
+<p>Puoi preparare mazzi tematici, per esempio horror o fantasy, togliendo le carte che non si adattano all’atmosfera. Se non hai un mazzo, va bene anche un programma che pesca le carte a caso.</p>
+<p>Le carte non predicono nulla. Le usiamo come qualsiasi altro generatore casuale, con il vantaggio che ogni immagine porta con sé molti significati.</p>
+<p><em>Questo articolo fa parte della serie <a href="../../articoli/2023-11-05-oracoli-e-presagi/index.html">Oracoli e Presagi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-07-tarocchi/</guid>
+  <pubDate>Tue, 07 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Archetipi junghiani e narrazione emergente nel gioco di ruolo solitario</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-05-archetipi-junghiani/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Secondo la psicologia analitica di Carl Gustav Jung, gli archetipi sono modelli e immagini primordiali che risiedono nell’inconscio collettivo e si manifestano nei miti, nei sogni e nelle opere creative. Il Vecchio Saggio, l’Eroe e l’Ombra sono tra i più noti.</p>
+<p>Chi gioca da solo interpreta di continuo simboli e parole per far procedere la storia. Gli archetipi sono un buon punto di partenza: li conosciamo già, spesso senza rendercene conto, e suggeriscono subito personaggi e situazioni.</p>
+<section id="gli-archetipi-più-ricorrenti" class="level2">
+<h2 class="anchored" data-anchor-id="gli-archetipi-più-ricorrenti">Gli archetipi più ricorrenti</h2>
+<ul>
+<li><strong>Il Vecchio Saggio</strong> rappresenta la conoscenza e la guida spirituale. Compare spesso come un anziano mentore o un consigliere del protagonista.</li>
+<li><strong>L’Eroe</strong> combatte per una causa giusta e affronta prove difficili. Rappresenta il coraggio e la determinazione.</li>
+<li><strong>Il Trickster</strong> è ambivalente: ingegnoso, furfante, portatore di cambiamento. Infrange le regole e ribalta le convenzioni con l’arguzia.</li>
+<li><strong>La Grande Madre</strong> incarna la fertilità, la creatività e la protezione. Può essere una matriarca benevola o una madre oscura e minacciosa.</li>
+<li><strong>L’Ombra</strong> raccoglie gli istinti e gli aspetti di noi che rifiutiamo. Per crescere, il protagonista deve imparare a integrarla.</li>
+</ul>
+</section>
+<section id="costruire-personaggi-e-trame" class="level2">
+<h2 class="anchored" data-anchor-id="costruire-personaggi-e-trame">Costruire personaggi e trame</h2>
+<p>Un mentore modellato sul Vecchio Saggio suggerisce già i tratti del personaggio. La sua storia può metterlo davanti a una prova in cui la saggezza non basta, come nel viaggio dell’eroe descritto da Joseph Campbell.</p>
+<p>Un personaggio ispirato all’Ombra lotta per tenere a bada i propri istinti, e la sua storia può ruotare attorno al tentativo di redimersi.</p>
+<p>I temi di un archetipo possono emergere durante il gioco, senza forzature. Un Trickster si ritrova suo malgrado a rovesciare un’ingiustizia. Un’eroina scopre di avere una forza che non credeva di possedere.</p>
+</section>
+<section id="alcune-tecniche" class="level2">
+<h2 class="anchored" data-anchor-id="alcune-tecniche">Alcune tecniche</h2>
+<ul>
+<li><strong>Carte oracolari.</strong> Interpreta ogni carta secondo l’archetipo che rappresenta e ricavane un evento.</li>
+<li><strong>I Ching.</strong> Leggi l’esagramma come un simbolo e usalo per introdurre una svolta.</li>
+<li><strong>Dadi.</strong> Assegna un significato ai risultati: pari è una prova da superare, dispari un incontro importante.</li>
+<li><strong>Associazione libera.</strong> Lascia emergere le immagini senza controllarle e scegli quelle che ti servono.</li>
+<li><strong>Divinazione per il personaggio.</strong> Tira le carte per lui, o leggigli l’oroscopo.</li>
+<li><strong>Domande aperte.</strong> Poniti una domanda e tratta la prima risposta che ti viene in mente come uno spunto.</li>
+</ul>
+</section>
+<section id="dal-simbolo-alla-situazione-di-gioco" class="level2">
+<h2 class="anchored" data-anchor-id="dal-simbolo-alla-situazione-di-gioco">Dal simbolo alla situazione di gioco</h2>
+<p>Un simbolo diventa utile quando lo traduci in qualcosa che accade nel mondo di gioco. Qualche esempio:</p>
+<ul>
+<li>Giochi nell’Antico Egitto e peschi la Torre dal mazzo dei Tarocchi: una piramide crolla all’improvviso, e tutti lo leggono come un presagio.</li>
+<li>In un gioco fantasy interpreti la runa Algiz come protezione: un druido offre riparo al tuo personaggio durante una tempesta magica.</li>
+<li>Dall’I Ching ottieni l’esagramma 43, la Risolutezza, con una linea mutevole che leggi come un ostacolo: una frana blocca il cammino del gruppo.</li>
+<li>I dadi danno 4 e 6, e decidi che indicano un ostacolo: una banda di briganti attacca i personaggi.</li>
+<li>Fai associazioni libere su una spada trovata in una cripta e immagini una grande battaglia del passato. Ora l’arma ha un’origine.</li>
+</ul>
+</section>
+<section id="il-giocatore-come-co-autore" class="level2">
+<h2 class="anchored" data-anchor-id="il-giocatore-come-co-autore">Il giocatore come co-autore</h2>
+<p>L’immagine arriva dalla carta, dal dado o dall’inconscio. Sei tu a decidere che cosa diventa: la torre che crolla è una piramide, un campanile o la reputazione di un re, a seconda di dove si trova il tuo personaggio. Ogni interpretazione fa nascere nuove immagini, che puoi usare nella scena successiva.</p>
+</section>
+<section id="letture-consigliate" class="level2">
+<h2 class="anchored" data-anchor-id="letture-consigliate">Letture consigliate</h2>
+<ul>
+<li>C.G. Jung, <em>Gli archetipi e l’inconscio collettivo</em>, Opere, vol.&nbsp;9, tomo 1, Boringhieri, 1980.</li>
+<li>J. Campbell, <em>L’eroe dai mille volti</em>.</li>
+</ul>
+<p><em>Questo articolo fa parte della serie <a href="../../articoli/2023-11-05-oracoli-e-presagi/index.html">Oracoli e Presagi</a>.</em></p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-05-archetipi-junghiani/</guid>
+  <pubDate>Sun, 05 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Oracoli e Presagi: tecniche divinatorie applicate al GDRS</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-05-oracoli-e-presagi/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Le antiche arti divinatorie sono piene di simboli, segni e rituali che stimolano l’intuito e si prestano a molte interpretazioni. In questa serie le usiamo per giocare, come supporto al gioco di ruolo solitario e senza alcuna pretesa magica o mistica.</p>
+<p>Ogni articolo presenta una tecnica e mostra come portarla al tavolo. I Tarocchi, le rune e l’I Ching danno simboli da interpretare nella situazione di gioco. Gli archetipi e l’associazione libera aiutano a trovare personaggi e storie nel proprio immaginario.</p>
+<section id="gli-articoli-della-serie" class="level2">
+<h2 class="anchored" data-anchor-id="gli-articoli-della-serie">Gli articoli della serie</h2>
+<ol type="1">
+<li><a href="../../articoli/2023-11-05-archetipi-junghiani/index.html">Archetipi junghiani e narrazione emergente nel gioco di ruolo solitario</a></li>
+<li><a href="../../articoli/2023-11-07-tarocchi/index.html">I Tarocchi come motore narrativo</a></li>
+<li><a href="../../articoli/2023-11-09-rune/index.html">Le rune e il fato</a></li>
+<li><a href="../../articoli/2023-11-11-i-ching/index.html">Un oracolo antico: l’I Ching</a></li>
+<li><a href="../../articoli/2023-11-13-potere-delle-parole/index.html">Il potere delle parole</a></li>
+<li><a href="../../articoli/2023-11-15-giocatore-sciamano/index.html">Il giocatore sciamano</a></li>
+</ol>
+<p>Da questa serie è nato il libro <a href="https://ruolatorisolitari.itch.io/oracoli-e-presagi">Oracoli e Presagi</a>.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Oracoli e Presagi</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-05-oracoli-e-presagi/</guid>
+  <pubDate>Sun, 05 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Bluebooking e GDRS</title>
+  <dc:creator>Roberto Bisceglie</dc:creator>
+  <link>https://ruolatorisolitari.it/articoli/2023-11-01-bluebooking-e-gdrs/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Il <em>bluebooking</em> nasce nei giochi di ruolo di gruppo: i giocatori scrivono che cosa succede ai loro personaggi tra una sessione e l’altra. La stessa abitudine si può portare nel gioco solitario, per avere storie più dettagliate e personaggi più definiti.</p>
+<p><strong>Nota.</strong> Questo articolo è una proposta sperimentale, non il resoconto di un’esperienza. A giudizio di chi scrive il bluebooking può essere un’espansione interessante del gioco solitario, ma non è obbligatorio né necessario.</p>
+<section id="che-cosè-il-bluebooking" class="level2">
+<h2 class="anchored" data-anchor-id="che-cosè-il-bluebooking">Che cos’è il bluebooking?</h2>
+<p>Con <em>bluebooking</em> si intendono i resoconti che i giocatori scrivono sui propri personaggi al di fuori delle sessioni: azioni, pensieri, dialoghi, fatti avvenuti nelle pause o in parallelo agli eventi della campagna. Il nome viene dai quaderni con la copertina blu usati in origine per scriverli. Oggi vale per qualsiasi testo di questo tipo, su qualunque supporto.</p>
+<p>In un gruppo serve a quattro cose:</p>
+<ol type="1">
+<li><strong>Conoscere meglio il personaggio.</strong> Il giocatore ne approfondisce la personalità, il passato e le motivazioni.</li>
+<li><strong>Gestire gli eventi fuori sessione.</strong> Le azioni secondarie si risolvono per iscritto e non interrompono la storia principale.</li>
+<li><strong>Restare nel gioco.</strong> Tra una sessione e l’altra il giocatore continua a pensare al suo personaggio.</li>
+<li><strong>Parlare con il master.</strong> I testi contengono idee, piani e desideri che il GM può usare nella trama.</li>
+</ol>
+<p>Le forme variano: un diario, una lettera, un dialogo, la descrizione di un evento. Alcuni gruppi fissano regole, per esempio un limite di lunghezza o un tema; altri lasciano piena libertà.</p>
+</section>
+<section id="adattarlo-al-gioco-solitario" class="level2">
+<h2 class="anchored" data-anchor-id="adattarlo-al-gioco-solitario">Adattarlo al gioco solitario</h2>
+<p>Quando giochi da solo sei sia il giocatore sia il GM. Non devi coordinarti con nessuno, quindi puoi decidere tu che cosa scrivere e quanto. Di solito conviene annotare:</p>
+<ul>
+<li><strong>Azioni, conversazioni e decisioni</strong> del personaggio, su un documento, un diario di gioco o un’app di note.</li>
+<li><strong>Le sue reazioni.</strong> Scrivi dal suo punto di vista e chiediti come reagirebbe a ogni situazione.</li>
+<li><strong>Il rapporto con il mondo:</strong> gli incontri con i PNG, i luoghi visitati, i problemi risolti.</li>
+<li><strong>I cambiamenti</strong> nella sua personalità con il passare del tempo.</li>
+</ul>
+<p>Le note ti aiutano anche a evitare contraddizioni, perché puoi ricontrollare che cosa è successo. E le azioni passate diventano materiale per nuove trame.</p>
+</section>
+<section id="il-registro-del-personaggio" class="level2">
+<h2 class="anchored" data-anchor-id="il-registro-del-personaggio">Il registro del personaggio</h2>
+<p>Un registro completo contiene:</p>
+<ol type="1">
+<li><strong>Caratteristiche.</strong> Aspetto fisico, personalità, abilità speciali.</li>
+<li><strong>Motivazioni e obiettivi.</strong> Che cosa lo spinge ad agire? Che cosa sogna?</li>
+<li><strong>Storia personale.</strong> L’infanzia, gli eventi importanti, come è arrivato alla situazione attuale.</li>
+<li><strong>Relazioni con i PNG.</strong> Chi conta nella sua vita, e perché.</li>
+<li><strong>Inventario.</strong> Da solo devi gestire tutte le risorse e gli oggetti, quindi tienili scritti.</li>
+</ol>
+<p>Quando devi prendere una decisione, rileggi il registro: ti ricorda che cosa vuole il personaggio e quali abilità e risorse ha per risolvere il problema che hai davanti.</p>
+</section>
+<section id="entrare-nel-personaggio" class="level2">
+<h2 class="anchored" data-anchor-id="entrare-nel-personaggio">Entrare nel personaggio</h2>
+<p>Alcuni suggerimenti pratici:</p>
+<ol type="1">
+<li><strong>Scrivi in prima persona.</strong> Racconta il mondo come lo vede lui.</li>
+<li><strong>Annota il monologo interiore.</strong> Pensieri, dubbi, speranze e timori mentre affronta un pericolo.</li>
+<li><strong>Descrivi ciò che nota lui.</strong> Davanti allo stesso paesaggio un ladro e un sacerdote guardano cose diverse.</li>
+<li><strong>Tieni presenti gli obiettivi.</strong> Chiediti se ogni decisione lo avvicina a quello che vuole.</li>
+<li><strong>Lascialo cambiare.</strong> La coerenza conta, ma un personaggio credibile cresce e a volte si contraddice.</li>
+</ol>
+</section>
+<section id="le-interazioni-con-i-png" class="level2">
+<h2 class="anchored" data-anchor-id="le-interazioni-con-i-png">Le interazioni con i PNG</h2>
+<p>Nel gioco solitario le conversazioni con i PNG possono cambiare la direzione della storia, e sei tu a gestire entrambe le parti.</p>
+<ol type="1">
+<li><strong>Tieni un registro.</strong> Annota che cosa si sono detti, che cosa hanno fatto e quali trame restano aperte.</li>
+<li><strong>Scrivi dal punto di vista del personaggio.</strong> Come interpreta le parole e i comportamenti dell’altro?</li>
+<li><strong>Fai il GM quando serve.</strong> Scrivi le risposte del PNG in base al suo carattere e ai suoi obiettivi.</li>
+<li><strong>Fai evolvere le relazioni.</strong> Le scelte del personaggio devono influire sul modo in cui i PNG lo trattano in seguito.</li>
+</ol>
+<p>Per rendere credibili i dialoghi, immagina come parlerebbe quella persona in quel mondo e fai in modo che le sue reazioni dipendano da ciò che prova e vuole. Usa PNG con caratteri e storie diversi tra loro. Ogni tanto, falli reagire in modo inatteso.</p>
+</section>
+<section id="sviluppare-le-trame" class="level2">
+<h2 class="anchored" data-anchor-id="sviluppare-le-trame">Sviluppare le trame</h2>
+<p>Il registro serve anche a seguire i fili narrativi:</p>
+<ol type="1">
+<li><strong>Segna le scelte importanti:</strong> decisioni, alleanze, promesse.</li>
+<li><strong>Segna le conseguenze a lungo termine:</strong> che cosa è cambiato nel mondo e come reagiscono i PNG.</li>
+<li><strong>Crea sottotrame</strong> legate alle relazioni, ai segreti e agli obiettivi personali del personaggio.</li>
+<li><strong>Osserva come cambia il personaggio.</strong> Una decisione può dargli un nuovo obiettivo.</li>
+<li><strong>Annota i segreti</strong> da svelare più avanti.</li>
+</ol>
+<p>Non decidere tutto in anticipo. Lascia spazio alle svolte che nascono dal gioco.</p>
+</section>
+<section id="descrivere-il-mondo" class="level2">
+<h2 class="anchored" data-anchor-id="descrivere-il-mondo">Descrivere il mondo</h2>
+<ol type="1">
+<li><strong>Usa i cinque sensi.</strong> Oltre a ciò che si vede, annota suoni, odori, sapori e sensazioni tattili.</li>
+<li><strong>Evita le descrizioni generiche.</strong> Un dettaglio preciso vale più di tre aggettivi.</li>
+<li><strong>Indica i punti di interesse:</strong> un luogo misterioso, un oggetto fuori posto. Sono motivi per esplorare.</li>
+<li><strong>Fai cambiare l’ambiente.</strong> Il meteo, il giorno e la notte, gli eventi imprevisti.</li>
+</ol>
+<p>Chiediti poi che effetto ha il luogo sul personaggio e se può entrare nella trama. Una rovina antica, per esempio, può contenere il segreto che guida la storia.</p>
+</section>
+<section id="retroscena-e-informazioni-segrete" class="level2">
+<h2 class="anchored" data-anchor-id="retroscena-e-informazioni-segrete">Retroscena e informazioni segrete</h2>
+<p>Se vuoi mistero e sorprese, dedica una parte del registro ai segreti:</p>
+<ol type="1">
+<li><strong>Indizi</strong> che il personaggio può trovare durante l’esplorazione.</li>
+<li><strong>Segreti e oggetti magici</strong> già scoperti, o di cui conosci l’esistenza.</li>
+<li><strong>Dettagli delle scoperte:</strong> com’era il luogo, che cosa diceva il testo, che forma aveva il simbolo.</li>
+<li><strong>Effetti sulla trama.</strong> Una scoperta deve cambiare qualcosa nelle decisioni del personaggio.</li>
+</ol>
+</section>
+<section id="per-provare" class="level2">
+<h2 class="anchored" data-anchor-id="per-provare">Per provare</h2>
+<p>Comincia con poco: una pagina di diario dopo la prossima sessione, o una lettera scritta dal tuo personaggio. Serve un po’ di pratica per capire quanto scrivere e quali note rileggi davvero.</p>
+<p>Nella seconda parte trovi strumenti, abitudini ed esempi: <a href="../../articoli/2024-03-05-ancora-bluebooking/index.html">Ancora bluebooking</a>.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Torna in cima</a> ]]></description>
+  <category>Tecniche</category>
+  <guid>https://ruolatorisolitari.it/articoli/2023-11-01-bluebooking-e-gdrs/</guid>
+  <pubDate>Wed, 01 Nov 2023 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,52 @@
+[
+  {
+    "listing": "/giochi.html",
+    "items": []
+  },
+  {
+    "listing": "/articoli/index.html",
+    "items": [
+      "/articoli/2026-12-24-si-riparte/index.html",
+      "/articoli/2025-03-26-non-e-tutto-journaling/index.html",
+      "/articoli/2025-02-24-senza-diario/index.html",
+      "/articoli/2024-12-06-guida-per-chi-si-sente-sopraffatto/index.html",
+      "/articoli/2024-11-17-metagame/index.html",
+      "/articoli/2024-03-13-diegesi/index.html",
+      "/articoli/2024-03-05-ancora-bluebooking/index.html",
+      "/articoli/2024-02-26-oltre-i-dadi/index.html",
+      "/articoli/2023-12-17-avventure-emergenti/index.html",
+      "/articoli/2023-11-16-come-un-personaggio-agisce/index.html",
+      "/articoli/2023-11-15-giocatore-sciamano/index.html",
+      "/articoli/2023-11-13-potere-delle-parole/index.html",
+      "/articoli/2023-11-11-i-ching/index.html",
+      "/articoli/2023-11-09-rune/index.html",
+      "/articoli/2023-11-07-tarocchi/index.html",
+      "/articoli/2023-11-05-archetipi-junghiani/index.html",
+      "/articoli/2023-11-05-oracoli-e-presagi/index.html",
+      "/articoli/2023-11-01-bluebooking-e-gdrs/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/articoli/2026-12-24-si-riparte/index.html",
+      "/articoli/2025-03-26-non-e-tutto-journaling/index.html",
+      "/articoli/2025-02-24-senza-diario/index.html",
+      "/articoli/2024-12-06-guida-per-chi-si-sente-sopraffatto/index.html",
+      "/articoli/2024-11-17-metagame/index.html",
+      "/articoli/2024-03-13-diegesi/index.html",
+      "/articoli/2024-03-05-ancora-bluebooking/index.html",
+      "/articoli/2024-02-26-oltre-i-dadi/index.html",
+      "/articoli/2023-12-17-avventure-emergenti/index.html",
+      "/articoli/2023-11-16-come-un-personaggio-agisce/index.html",
+      "/articoli/2023-11-15-giocatore-sciamano/index.html",
+      "/articoli/2023-11-13-potere-delle-parole/index.html",
+      "/articoli/2023-11-11-i-ching/index.html",
+      "/articoli/2023-11-09-rune/index.html",
+      "/articoli/2023-11-07-tarocchi/index.html",
+      "/articoli/2023-11-05-archetipi-junghiani/index.html",
+      "/articoli/2023-11-05-oracoli-e-presagi/index.html",
+      "/articoli/2023-11-01-bluebooking-e-gdrs/index.html"
+    ]
+  }
+]
