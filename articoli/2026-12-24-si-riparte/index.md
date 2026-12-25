@@ -6,7 +6,7 @@ date: 2026-12-24
 categories: [Novità]
 ---
 
-Il vecchio portale di Ruolatori Solitari non è più in linea. Questo è il sito nuovo.
+Il vecchio sito di Ruolatori Solitari non è più in linea. Questo è il sito nuovo.
 
 ## Che cosa trovi già
 
@@ -18,7 +18,7 @@ C'è anche [FASER 2.0](https://faser.ruolatorisolitari.it/), da leggere online o
 
 ## Che cosa manca
 
-I vecchi articoli non ci sono ancora. Se hai salvato una copia di qualche pagina, scrivilo nel [gruppo Telegram](https://t.me/ruolatorisolitari).
+Abbiamo recuperato e rivisto una parte dei [vecchi articoli](/articoli/index.qmd), ma non tutti. Se hai salvato una copia di qualche pagina, scrivilo nel [gruppo Telegram](https://t.me/ruolatorisolitari).
 
 ## Come dare una mano
 

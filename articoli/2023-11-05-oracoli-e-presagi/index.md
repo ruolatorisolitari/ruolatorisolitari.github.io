@@ -1,25 +1,23 @@
-# Oracoli e Presagi: tecniche divinatorie applicate al GDRS
+---
+title: "Oracoli e Presagi: tecniche divinatorie applicate al GDRS"
+description: "Una serie di articoli su archetipi, Tarocchi, rune, I Ching e parole come fonti di spunti per il gioco solitario."
+author: "Roberto Bisceglie"
+date: 2023-11-05
+categories: [Oracoli e Presagi]
+aliases: [/oracoli-e-presagi-tecniche-divinatorie-applicate-al-gdrs/]
+---
 
-Le antiche arti divinatorie sono dense di simboli, segni e rituali in grado di stimolare l'intuito e suggerire possibilità interpretative. In questa rubrica "Oracoli e Presagi" esploreremo come rivisitare queste pratiche mantenendone la portata evocativa, ma con intenti prettamente ludici e come supporto al gioco di ruolo solitario. 
+Le antiche arti divinatorie sono piene di simboli, segni e rituali che stimolano l'intuito e si prestano a molte interpretazioni. In questa serie le usiamo per giocare, come supporto al gioco di ruolo solitario e senza alcuna pretesa magica o mistica.
 
-Attraverso una serie di articoli presentiamo varie tecniche divinatorie e come possano essere integrate nel GDRS per ampliarne le possibilità narrative con spunti generati in modo intuitivo. Vedremo come i Tarocchi, le rune e l'I Ching possano fornire input simbolici da interpretare all'interno del contesto diegetico. 
+Ogni articolo presenta una tecnica e mostra come portarla al tavolo. I Tarocchi, le rune e l'I Ching danno simboli da interpretare nella situazione di gioco. Gli archetipi e l'associazione libera aiutano a trovare personaggi e storie nel proprio immaginario.
 
-Scopriremo pratiche divinatorie per dare forma agli elementi generati casualmente durante la partita, per esplorare gli archetipi che abitano il nostro immaginario e per attingere a serbatoi creativi interiori attraverso l'associazione libera.
+## Gli articoli della serie
 
-Il GDR solitario, grazie alla sua natura aperta e versatile, è il terreno fertile per sperimentare con queste tecniche senza alcuna pretesa magica o mistica, ma con l'obiettivo di ampliare le possibilità narrative ed espressive di questa forma di gioco così particolare.
+1. [Archetipi junghiani e narrazione emergente nel gioco di ruolo solitario](../2023-11-05-archetipi-junghiani/index.md)
+2. [I Tarocchi come motore narrativo](../2023-11-07-tarocchi/index.md)
+3. [Le rune e il fato](../2023-11-09-rune/index.md)
+4. [Un oracolo antico: l'I Ching](../2023-11-11-i-ching/index.md)
+5. [Il potere delle parole](../2023-11-13-potere-delle-parole/index.md)
+6. [Il giocatore sciamano](../2023-11-15-giocatore-sciamano/index.md)
 
-## Articoli di questa serie:
-
-1. Archetipi junghiani e narrazione emergente nel gioco di ruolo solitario
-
-2. I Tarocchi come motore narrativo: la cartomanzia al servizio del gioco solitario
-
-3. Le rune e il fato: incorporare gli arcani messaggi runici nella fiction
-
-4. L'enigma svelato: l'I Ching e la generazione di fili narrativi
-
-5. Gli specchi dell'anima: le carte dell'oracolo per esplorare la psiche del personaggio
-
-6. Il potere delle parole: domande, risposte intuitive e narrazione emergente 
-
-7. Il giocatore sciamano: tecniche divinatorie per esplorare altri mondi
+Da questa serie è nato il libro [Oracoli e Presagi](https://ruolatorisolitari.itch.io/oracoli-e-presagi).

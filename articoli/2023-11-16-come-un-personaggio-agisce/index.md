@@ -1,19 +1,24 @@
-## Come un personaggio agisce: le funzioni diverse dell’oracolo e delle abilità
+---
+title: "Come un personaggio agisce: le funzioni diverse dell'oracolo e delle abilità"
+description: "L'oracolo decide come reagisce il mondo. Che cosa fa il personaggio lo decidi tu."
+author: "Ruolatori Solitari"
+date: 2023-11-16
+categories: [Tecniche]
+aliases: [/2023/11/16/come-un-personaggio-agisce-le-funzioni-diverse-delloracolo-e-delle-abilita/]
+---
 
-Nei GDR solitari il controllo del personaggio è un aspetto cruciale. È il fulcro dell’interazione tra giocatori e ambiente. L’idea di lasciare l’azione del personaggio nelle mani dell’oracolo, tuttavia, solleva interrogativi sul reale controllo del giocatore.
+Nei GDR solitari capita di lasciare all'oracolo anche le azioni del personaggio. Ma se è l'oracolo a decidere, quanto controllo resta al giocatore?
 
-Il nocciolo della questione risiede nella distinzione del ruolo dell’oracolo: esso agisce come supporto per le reazioni del mondo circostante. La convinzione che il giocatore abbia il pieno controllo sul proprio personaggio è il punto in comune tra giochi solitari e quelli di gruppo. In questo senso, il giocatore è il principale artefice delle azioni del personaggio, non l’oracolo. L’oracolo, invece, interviene nel determinare la reazione dell’ambiente circostante.
+La risposta sta nel ruolo dell'oracolo: serve a stabilire le reazioni del mondo. Come nel gioco di gruppo, il giocatore ha il pieno controllo del proprio personaggio ed è lui a sceglierne le azioni.
 
-La distinzione è fondamentale: l’oracolo funge da strumento per delegare una parte dell’autorità del master a sé stesso, evitando così decisioni arbitrarie. Tuttavia, le azioni del personaggio dovrebbero seguire una logica intrinseca al contesto di gioco, evitando l’aleatorietà. Ciò apre due punti di intervento con margini di incertezza o generazione: la configurazione dell’ambiente e l’impostazione della scena possono essere determinate in parte attraverso strumenti casuali come tabelle di ispirazione.
+L'oracolo è lo strumento con cui deleghi una parte dell'autorità del master, così da evitare decisioni arbitrarie. Le azioni del personaggio, invece, seguono la logica della situazione e non dovrebbero essere casuali. L'incertezza entra in due punti: com'è fatto l'ambiente e come si apre la scena. Entrambi si possono determinare, almeno in parte, con strumenti casuali come le tabelle di ispirazione.
 
-Immagina un dungeon: la struttura delle stanze, il numero di uscite, le porte bloccate, gli incontri o gli indizi presenti. Anche la descrizione dell’ambiente (profumi, atmosfera, illuminazione) può essere generata in modo casuale. Una volta stabilito il quadro, il comportamento del personaggio segue una logica coerente con le sue caratteristiche e la caratterizzazione fornita.
+Immagina un dungeon. La struttura delle stanze, il numero di uscite, le porte bloccate, gli incontri, gli indizi: tutto questo si può generare a caso, e così anche i profumi, l'atmosfera e la luce. Una volta stabilito il quadro, il personaggio si comporta in modo coerente con le sue caratteristiche e con il carattere che gli hai dato.
 
-Questa coerenza non dovrebbe dipendere esclusivamente da prove di abilità. Il comportamento del guerriero o del ladro non è casuale, ma riflesso delle loro caratteristiche. Le abilità intervengono per determinare il grado di certezza nelle azioni in situazioni di pressione.
+Questa coerenza non dipende dalle prove di abilità. Il guerriero e il ladro non agiscono a caso. Le abilità servono a stabilire quanto è sicuro l'esito di un'azione quando il personaggio è sotto pressione.
 
-Ad esempio, se sei un ladro inseguito da un mostro, anche se sei abile, è probabile che tu inciampi in una trappola. In questo frangente, utilizzi l’abilità per cercare di evitarla. Il personaggio agisce quasi automaticamente, lasciando emergere l’istinto del ladro anche in situazioni di crisi.
+Per esempio, un ladro inseguito da un mostro rischia di finire in una trappola, anche se è abile. In quel momento usi l'abilità per vedere se riesce a evitarla: il ladro reagisce d'istinto, e il tiro ti dice se l'istinto basta.
 
-Il ruolo dell’oracolo emerge nel determinare le reazioni dell’ambiente circostante, come il comportamento dei PNG o dei mostri, o nello scattare di trappole non prevedibili. Tuttavia, la scelta d’azione del personaggio non dovrebbe essere limitata o determinata dall’oracolo, ma piuttosto suggerita dal contesto della scena.
+L'oracolo decide invece che cosa fanno i PNG e i mostri, o se scatta una trappola che non potevi prevedere. Non decide che cosa fa il tuo personaggio.
 
-Ad esempio, un guerriero di fronte a un pericolo affrontabile non scapperà, mentre un ladro, più propenso all’approccio furtivo, cercherà di evitare il conflitto. Queste decisioni non richiedono l’intervento dell’oracolo; sono il frutto della caratterizzazione del personaggio.
-
-In sintesi, l’oracolo assume un ruolo fondamentale nel determinare le reazioni dell’ambiente circostante, mentre il controllo e le azioni dei personaggi dovrebbero rispecchiare la coerenza del contesto e della caratterizzazione fornita dal giocatore.
+Un guerriero davanti a un pericolo che può affrontare non scappa. Un ladro, più incline a muoversi di nascosto, cercherà di evitare lo scontro. Per saperlo non serve un oracolo: basta conoscere il personaggio.
