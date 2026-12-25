@@ -6,7 +6,7 @@ arriva in `main`, GitHub compila il sito e lo pubblica dal ramo `gh-pages`.
 | Che cosa vuoi cambiare | Dove |
 | --- | --- |
 | Pagina iniziale | `index.qmd` |
-| Catalogo dei giochi | `catalogo.yml` (una riga per titolo) |
+| Catalogo generale dei titoli | `catalogo.yml` (una riga per titolo, con collana e repository) |
 | Risorse | `risorse/index.md` (italiano), `risorse/inglese.md` |
 | Guida e contatti | `comincia.md`, `partecipa.md` |
 | Articoli | `articoli/` |
